@@ -26,13 +26,13 @@ const translations = {
     hero_btn_secondary: "პაკეტის შემადგენლობა",
     hero_trust_caption: "ენდობა 1,500+ ქართული ბიზნესი",
     badge_nfa: "✓ სურსათის ეროვნული სააგენტო",
-    hero_srv_heading: "ჩვენი მომსახურება",
-    hero_srv_1: "Haccp სისტემის დანერგვა",
-    hero_srv_2: "შიდა აუდიტი",
-    hero_srv_3: "პერსონალის ტრენინგი",
-    hero_srv_4: "დოკუმენტაციის შემუშავება",
-    hero_srv_5: "სურსათის ეტიკეტირება",
-    hero_srv_6: "საკანონმდებლო სიახლეები",
+    hero_srv_heading: "ჩვენ გთავაზობთ",
+    hero_srv_1: "Haccp სისტემის დანერგვას",
+    hero_srv_2: "შიდა აუდიტს",
+    hero_srv_3: "პერსონალის ტრენინგს",
+    hero_srv_4: "დოკუმენტაციის შემუშავებას",
+    hero_srv_5: "სურსათის ეტიკეტირებას",
+    hero_srv_6: "საკანონმდებლო სიახლეებს",
     strip_2: "⏱ 10-15 დღეში დამზადება",
     strip_3: "⚙ ინდივიდუალური მიდგომა",
     strip_4: "🛡 მხარდაჭერა ინსპექტირებისას",
@@ -316,7 +316,7 @@ const translations = {
     hero_btn_secondary: "Состав пакета",
     hero_trust_caption: "Нам доверяют 1,500+ компаний в Грузии",
     badge_nfa: "✓ Нац. агентство продовольствия",
-    hero_srv_heading: "Наши услуги",
+    hero_srv_heading: "Мы Предлагаем",
     hero_srv_1: "Внедрение системы HACCP",
     hero_srv_2: "Внутренний аудит",
     hero_srv_3: "Обучение персонала",
@@ -631,7 +631,7 @@ const translations = {
     hero_btn_secondary: "Package Contents",
     hero_trust_caption: "Trusted by 1,500+ businesses in Georgia",
     badge_nfa: "✓ National Food Agency",
-    hero_srv_heading: "Our Services",
+    hero_srv_heading: "We Offer",
     hero_srv_1: "HACCP System Implementation",
     hero_srv_2: "Internal Audit",
     hero_srv_3: "Staff Training",
@@ -1211,3 +1211,25 @@ phoneWraps.forEach((wrap) => {
 document.addEventListener("click", () => {
   closeAllPhoneMenus();
 });
+
+function detectInitialLang() {
+  const saved = localStorage.getItem("haccp_lang");
+  if (saved && translations[saved]) return saved;
+
+  const browserLang = (navigator.language || navigator.userLanguage || "").toLowerCase();
+  if (browserLang.startsWith("ru")) return "ru";
+  if (browserLang.startsWith("en")) return "en";
+  return "ka";
+}
+
+// ენის ღილაკების event listener-ები (შენი არსებული კოდი)
+langBtns.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const selectedLang = btn.dataset.lang;
+    applyLanguage(selectedLang);
+  });
+});
+
+// გვერდის პირველ ჩატვირთვაზე ენის გამოყენება:
+const initialLang = detectInitialLang();
+applyLanguage(initialLang);

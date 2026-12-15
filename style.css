@@ -26,7 +26,7 @@ html {
 }
 
 body {
-  font-family: 'Noto Sans Georgian', sans-serif;
+  font-family: 'Noto Sans Georgian', 'Noto Sans', sans-serif;
   color: var(--text-dark);
   background-color: var(--bg-white);
   line-height: 1.6;
