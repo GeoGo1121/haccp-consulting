@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="leg_page_title">
+      საკანონმდებლო და ნორმატიული ბაზა — HACCP Guard
+    </title>
+    <link rel="icon" type="image/svg+xml" href="logo-icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <span data-i18n="top_bar"
+          >✓ სურსათის ეროვნული სააგენტოს სტანდარტებით</span
+        >
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">
+            <img
+              src="logo-icon.svg"
+              alt="HACCP Guard Logo"
+              width="54"
+              height="36"
+            />
+          </span>
+          <div class="logo-text">
+            <strong>HACCP GUARD</strong>
+            <small data-i18n="brand_sub">სურსათის უვნებლობა</small>
+          </div>
+        </a>
+
+        <nav class="main-nav" id="mainNav">
+          <a href="index.html#about" data-i18n="nav_about">ჩვენს შესახებ</a>
+          <a href="index.html#services" data-i18n="nav_services">სერვისები</a>
+          <a href="index.html#industries" data-i18n="nav_industries"
+            >ინდუსტრიები</a
+          >
+          <a href="index.html#samples" data-i18n="nav_samples">ნიმუშები</a>
+          <a href="index.html#faq" data-i18n="nav_faq">კითხვები</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switcher-wrap" id="langSwitcherWrap">
+            <div
+              class="lang-inline"
+              role="group"
+              aria-label="Language selector"
+            >
+              <button type="button" class="lang-btn active" data-lang="ka">
+                ქარ
+              </button>
+              <span class="lang-divider">/</span>
+              <button type="button" class="lang-btn" data-lang="ru">РУС</button>
+              <span class="lang-divider">/</span>
+              <button type="button" class="lang-btn" data-lang="en">ENG</button>
+            </div>
+
+            <div class="lang-dropdown">
+              <button
+                type="button"
+                class="lang-trigger"
+                id="langTrigger"
+                aria-expanded="false"
+                aria-haspopup="menu"
+                aria-label="Select language"
+              >
+                <span id="langCurrentLabel">ქარ</span>
+                <span class="lang-caret" aria-hidden="true">▾</span>
+              </button>
+              <div class="lang-menu" id="langMenu" role="menu">
+                <button
+                  type="button"
+                  class="lang-option active"
+                  role="menuitemradio"
+                  aria-checked="true"
+                  data-lang="ka"
+                >
+                  ქარ
+                </button>
+                <button
+                  type="button"
+                  class="lang-option"
+                  role="menuitemradio"
+                  aria-checked="false"
+                  data-lang="ru"
+                >
+                  РУС
+                </button>
+                <button
+                  type="button"
+                  class="lang-option"
+                  role="menuitemradio"
+                  aria-checked="false"
+                  data-lang="en"
+                >
+                  ENG
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <a href="tel:+995555637701" class="phone-link">+995 555 63 77 01</a>
+          <button
+            type="button"
+            class="mobile-toggle"
+            id="mobileToggle"
+            aria-label="Toggle Menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="subpage-hero">
+        <div class="container">
+          <a
+            href="index.html#services"
+            class="back-link"
+            data-i18n="back_to_services"
+            >← უკან სერვისებზე</a
+          >
+          <h1 data-i18n="leg_h1">საკანონმდებლო და ნორმატიული ბაზა</h1>
+          <p data-i18n="leg_hero_desc">
+            სურსათის უვნებლობისა და HACCP-ის სისტემის დანერგვისას
+            ვხელმძღვანელობთ საერთაშორისო სახელმძღვანელო პრინციპებით,
+            სტანდარტებითა და საქართველოს მოქმედი კანონმდებლობით — საერთაშორისო
+            ჩარჩოდან კონკრეტული სექტორის ტექნიკურ მოთხოვნებამდე.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="table-responsive">
+            <table class="data-table">
+              <thead>
+                <tr>
+                  <th data-i18n="leg_th_level">დონე</th>
+                  <th data-i18n="leg_th_code">ნომერი / კოდი</th>
+                  <th data-i18n="leg_th_title">
+                    დოკუმენტის სახელწოდება / მიმართულება
+                  </th>
+                  <th data-i18n="leg_th_source">წყარო / საკანონმდებლო მაცნე</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td data-i18n="leg_r1_level">საერთაშორისო ჩარჩო</td>
+                  <td><span class="table-badge">CXC 1-1969</span></td>
+                  <td data-i18n="leg_r1_title">
+                    Codex Alimentarius — სურსათის ჰიგიენის ზოგადი პრინციპები
+                    (HACCP-ის სისტემის და მისი გამოყენების სახელმძღვანელოს
+                    ჩათვლით)
+                  </td>
+                  <td data-i18n="leg_r1_source">
+                    საერთაშორისო სტანდარტი (FAO / WHO)
+                  </td>
+                </tr>
+                <tr>
+                  <td data-i18n="leg_r2_level">საერთაშორისო სტანდარტი</td>
+                  <td><span class="table-badge">ISO 22000:2018</span></td>
+                  <td data-i18n="leg_r2_title">
+                    სურსათის უვნებლობის მენეჯმენტის სისტემები — მოთხოვნები
+                    სასურსათო ჯაჭვის ნებისმიერი ორგანიზაციისთვის
+                  </td>
+                  <td data-i18n="leg_r2_source">
+                    საერთაშორისო სტანდარტი (ISO)
+                  </td>
+                </tr>
+                <tr>
+                  <td data-i18n="leg_r3_level">ეროვნული კანონმდებლობა</td>
+                  <td>
+                    <span class="table-badge" data-i18n="leg_r3_code"
+                      >კოდექსი</span
+                    >
+                  </td>
+                  <td data-i18n="leg_r3_title">
+                    საქართველოს კანონი — სურსათის/ცხოველის საკვების უვნებლობის,
+                    ვეტერინარიისა და მცენარეთა დაცვის კოდექსი
+                  </td>
+                  <td>
+                    <a
+                      href="https://matsne.gov.ge"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style="color: var(--accent); font-weight: 600"
+                      >matsne.gov.ge</a
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td data-i18n="leg_r4_level">მთავრობის დადგენილება</td>
+                  <td>
+                    <span class="table-badge" data-i18n="leg_r4_code"
+                      >№173</span
+                    >
+                  </td>
+                  <td data-i18n="leg_r4_title">
+                    საქართველოს მთავრობის დადგენილება №173 — სურსათის/ცხოველის
+                    საკვების ჰიგიენის გამარტივებული წესი
+                  </td>
+                  <td>
+                    <a
+                      href="https://matsne.gov.ge/ka/document/view/1007830?publication=0"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style="color: var(--accent); font-weight: 600"
+                      data-i18n="leg_r4_source"
+                      >matsne.gov.ge (№173)</a
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td data-i18n="leg_r5_level">მთავრობის დადგენილება</td>
+                  <td>
+                    <span class="table-badge" data-i18n="leg_r5_code"
+                      >№301</span
+                    >
+                  </td>
+                  <td data-i18n="leg_r5_title">
+                    საქართველოს მთავრობის დადგენილება №301 — ტექნიკური
+                    რეგლამენტი „მომხმარებლისთვის სურსათის შესახებ ინფორმაციის
+                    მიწოდების თაობაზე“
+                  </td>
+                  <td>
+                    <a
+                      href="https://matsne.gov.ge/ka/document/view/3328780?publication=0"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style="color: var(--accent); font-weight: 600"
+                      data-i18n="leg_r5_source"
+                      >matsne.gov.ge (№301)</a
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td data-i18n="leg_r6_level">მთავრობის დადგენილება</td>
+                  <td>
+                    <span class="table-badge" data-i18n="leg_r6_code"
+                      >№118</span
+                    >
+                  </td>
+                  <td data-i18n="leg_r6_title">
+                    საქართველოს მთავრობის დადგენილება №118 — სურსათის
+                    უვნებლობისა და ჰიგიენის სფეროს ტექნიკური რეგლამენტი
+                  </td>
+                  <td>
+                    <a
+                      href="https://matsne.gov.ge/ka/document/view/3217675?publication=0"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style="color: var(--accent); font-weight: 600"
+                      data-i18n="leg_r6_source"
+                      >matsne.gov.ge (№118)</a
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td data-i18n="leg_r7_level">მთავრობის დადგენილება</td>
+                  <td>
+                    <span class="table-badge" data-i18n="leg_r7_code"
+                      >№127</span
+                    >
+                  </td>
+                  <td data-i18n="leg_r7_title">
+                    საქართველოს მთავრობის დადგენილება №127 — სურსათის
+                    უვნებლობისა და სექტორული მოთხოვნების მარეგულირებელი აქტი
+                  </td>
+                  <td>
+                    <a
+                      href="https://matsne.gov.ge/ka/document/view/6481590?publication=0"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style="color: var(--accent); font-weight: 600"
+                      data-i18n="leg_r7_source"
+                      >matsne.gov.ge (№127)</a
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td data-i18n="leg_r8_level">მთავრობის დადგენილება</td>
+                  <td>
+                    <span class="table-badge" data-i18n="leg_r8_code"
+                      >№581</span
+                    >
+                  </td>
+                  <td data-i18n="leg_r8_title">
+                    საქართველოს მთავრობის დადგენილება №581 — სურსათის
+                    უვნებლობისა და სექტორული მოთხოვნების მარეგულირებელი აქტი
+                  </td>
+                  <td>
+                    <a
+                      href="https://matsne.gov.ge/ka/document/view/3049236?publication=0"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style="color: var(--accent); font-weight: 600"
+                      data-i18n="leg_r8_source"
+                      >matsne.gov.ge (№581)</a
+                    >
+                  </td>
+                </tr>
+                <tr>
+                  <td data-i18n="leg_r9_level">მთავრობის დადგენილება</td>
+                  <td>
+                    <span class="table-badge" data-i18n="leg_r9_code"
+                      >№588</span
+                    >
+                  </td>
+                  <td data-i18n="leg_r9_title">
+                    საქართველოს მთავრობის დადგენილება №588 — ხორცის შენახვის
+                    ვადებისა და პირობების მარეგულირებელი მოთხოვნები
+                  </td>
+                  <td>
+                    <a
+                      href="https://www.matsne.gov.ge/ka/document/view/7061075?publication=0"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      style="color: var(--accent); font-weight: 600"
+                      data-i18n="leg_r9_source"
+                      >matsne.gov.ge (№588)</a
+                    >
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="subpage-block">
+            <h2 class="subpage-block-title" data-i18n="leg_usage_title">
+              როგორ ვიყენებთ საკანონმდებლო ბაზას ობიექტებზე
+            </h2>
+            <div class="about-grid">
+              <article class="about-card">
+                <h3 data-i18n="leg_u1_title">HoReCa ობიექტები</h3>
+                <p data-i18n="leg_u1_desc">
+                  ვამუშავებთ ჰიგიენის წესებს, ნაკადებისა და დროის გამიჯვნას,
+                  თერმული დამუშავებისა და შენახვის ტემპერატურის ჟურნალებს,
+                  აგრეთვე მომხმარებლისთვის ალერგენების შესახებ ინფორმაციის
+                  მიწოდებას.
+                </p>
+              </article>
+
+              <article class="about-card">
+                <h3 data-i18n="leg_u2_title">მწარმოებელი საწარმოები</h3>
+                <p data-i18n="leg_u2_desc">
+                  სისტემას ვაგებთ Codex Alimentarius-ისა და ISO 22000-ის
+                  ლოგიკით, შესაბამისი დადგენილებების (მათ შორის №118, №127, №581
+                  და ხორცის მიმართულებით №588) და ეტიკეტირების მოთხოვნების
+                  (№301) გათვალისწინებით.
+                </p>
+              </article>
+            </div>
+
+            <div class="about-approach" style="margin-top: 24px">
+              <h3 data-i18n="leg_u3_title">
+                სპეციალიზებული მარკეტები და საწყობები
+              </h3>
+              <p data-i18n="leg_u3_desc">
+                ვამართავთ მიღების კონტროლს, ტემპერატურულ რეჟიმებს, სასაქონლო
+                მეზობლობას, ვარგისიანობის ვადებსა და მიკვლევადობის ჩანაწერებს.
+              </p>
+            </div>
+          </div>
+
+          <div class="cta-banner">
+            <div class="cta-banner-text">
+              <h3 data-i18n="leg_cta_title">
+                გჭირდებათ კონსულტაცია მოქმედ რეგულაციებთან შესაბამისობაზე?
+              </h3>
+              <p data-i18n="leg_cta_desc">
+                შევაფასებთ თქვენი ობიექტის საქმიანობის სფეროს და მოვამზადებთ
+                მოქმედ ნორმატიულ ბაზაზე დაფუძნებულ დოკუმენტაციას.
+              </p>
+            </div>
+            <a
+              href="index.html#contact"
+              class="btn btn-primary"
+              data-i18n="btn_contact_us"
+              >დაგვიკავშირდით →</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-contacts">
+          <a href="tel:+995555637701" class="footer-link"
+            >📞 +995 555 63 77 01</a
+          >
+          <a href="mailto:zaurigorgiladze@mail.ru" class="footer-link"
+            >✉️ zaurigorgiladze@mail.ru</a
+          >
+          <a
+            href="https://maps.app.goo.gl/2ACKCvF8bZUZnSS99"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-link"
+            data-i18n="contact_loc"
+          >
+            📍 ვაჟა ფშაველას 98, ქ. ბათუმი
+          </a>
+        </div>
+        <p class="footer-copy">
+          © 2026 HACCP Guard.
+          <span data-i18n="footer_rights">ყველა უფლება დაცულია.</span>
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>

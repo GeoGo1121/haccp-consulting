@@ -1,0 +1,546 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="haccp_page_title">
+      HACCP სისტემის დანერგვა — HACCP Guard
+    </title>
+    <link rel="icon" type="image/svg+xml" href="logo-icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <span data-i18n="top_bar"
+          >✓ სურსათის ეროვნული სააგენტოს სტანდარტებით</span
+        >
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">
+            <img
+              src="logo-icon.svg"
+              alt="HACCP Guard Logo"
+              width="54"
+              height="36"
+            />
+          </span>
+          <div class="logo-text">
+            <strong>HACCP GUARD</strong>
+            <small data-i18n="brand_sub">სურსათის უვნებლობა</small>
+          </div>
+        </a>
+
+        <nav class="main-nav" id="mainNav">
+          <a href="index.html#about" data-i18n="nav_about">ჩვენს შესახებ</a>
+          <a href="index.html#services" data-i18n="nav_services">სერვისები</a>
+          <a href="index.html#industries" data-i18n="nav_industries"
+            >ინდუსტრიები</a
+          >
+          <a href="index.html#samples" data-i18n="nav_samples">ნიმუშები</a>
+          <a href="index.html#faq" data-i18n="nav_faq">კითხვები</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switcher-wrap" id="langSwitcherWrap">
+            <div
+              class="lang-inline"
+              role="group"
+              aria-label="Language selector"
+            >
+              <button type="button" class="lang-btn active" data-lang="ka">
+                ქარ
+              </button>
+              <span class="lang-divider">/</span>
+              <button type="button" class="lang-btn" data-lang="ru">РУС</button>
+              <span class="lang-divider">/</span>
+              <button type="button" class="lang-btn" data-lang="en">ENG</button>
+            </div>
+
+            <div class="lang-dropdown">
+              <button
+                type="button"
+                class="lang-trigger"
+                id="langTrigger"
+                aria-expanded="false"
+                aria-haspopup="menu"
+                aria-label="Select language"
+              >
+                <span id="langCurrentLabel">ქარ</span>
+                <span class="lang-caret" aria-hidden="true">▾</span>
+              </button>
+              <div class="lang-menu" id="langMenu" role="menu">
+                <button
+                  type="button"
+                  class="lang-option active"
+                  role="menuitemradio"
+                  aria-checked="true"
+                  data-lang="ka"
+                >
+                  ქარ
+                </button>
+                <button
+                  type="button"
+                  class="lang-option"
+                  role="menuitemradio"
+                  aria-checked="false"
+                  data-lang="ru"
+                >
+                  РУС
+                </button>
+                <button
+                  type="button"
+                  class="lang-option"
+                  role="menuitemradio"
+                  aria-checked="false"
+                  data-lang="en"
+                >
+                  ENG
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <a href="tel:+995555637701" class="phone-link">+995 555 63 77 01</a>
+          <button
+            type="button"
+            class="mobile-toggle"
+            id="mobileToggle"
+            aria-label="Toggle Menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="subpage-hero">
+        <div class="container">
+          <a
+            href="index.html#services"
+            class="back-link"
+            data-i18n="back_to_services"
+            >← უკან სერვისებზე</a
+          >
+          <h1 data-i18n="haccp_h1">HACCP სისტემის დანერგვა</h1>
+          <p data-i18n="haccp_hero_desc">
+            სურსათის უვნებლობისა და HACCP სისტემების საკონსულტაციო-საინფორმაციო
+            მომსახურების ჯგუფი ახორციელებს HACCP სისტემების დანერგვას როგორც
+            HoReCa სექტორში, ისე კვების პროდუქტების საწარმოებში, მარკეტებსა და
+            საწყობებში — ისე, რომ წესები მუშაობდეს რეალურ პროცესებში და არ
+            დარჩეს მხოლოდ ქაღალდზე.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="about-approach">
+            <h3 data-i18n="haccp_horeca_title">
+              HACCP სისტემის დანერგვა HoReCa და საზოგადოებრივი კვების ობიექტებში
+            </h3>
+            <p data-i18n="haccp_horeca_p1">
+              სურსათის უვნებლობის სისტემა არ იქმნება აბრის მიხედვით — ის თქვენი
+              სამზარეულოს რეალურ პროცესებს უნდა მოერგოს. მნიშვნელობა აქვს იმას,
+              ნედლეულს ადგილზე ამუშავებთ, ნახევარფაბრიკატს აცხელებთ, კერძებს
+              მიტანაზე უშვებთ თუ რამდენიმე ფილიალს ამარაგებთ.
+            </p>
+            <p class="about-approach-highlight" data-i18n="haccp_horeca_p2">
+              საქართველოში მოქმედი მოთხოვნებისა და სურსათის ეროვნული სააგენტოს
+              ინსპექტირების პრაქტიკის გათვალისწინებით, დოკუმენტაციაში ზუსტად
+              აისახება საქმიანობის ფარგლები — შაბლონური ფორმულირებებისა და
+              ზედმეტი ბიუროკრატიის გარეშე.
+            </p>
+          </div>
+
+          <div class="subpage-block">
+            <h2 class="subpage-block-title" data-i18n="haccp_who_title">
+              ვისთან ვმუშაობთ (HoReCa მიმართულება)
+            </h2>
+            <div class="about-grid">
+              <article class="about-card">
+                <h3 data-i18n="haccp_cat1_title">
+                  განთავსების ობიექტები (კვების ნაწილი)
+                </h3>
+                <p data-i18n="haccp_cat1_desc">
+                  სასტუმროები, აპარტ-ოტელები, საოჯახო სასტუმროები, ჰოსტელები,
+                  გლემპინგები, საკურორტო კომპლექსები და სანატორიუმები. ყურადღება
+                  ექცევა საუზმის ბუფეტს, რესტორანს, ლობი-ბარს, room service-სა
+                  და დიეტური კვების ბლოკებს.
+                </p>
+              </article>
+
+              <article class="about-card">
+                <h3 data-i18n="haccp_cat2_title">რესტორნები</h3>
+                <p data-i18n="haccp_cat2_desc">
+                  სრული ციკლისა და სპეციალიზებული რესტორნები — სუში-ბარი,
+                  სტეიკჰაუსი, ზღვის პროდუქტების ობიექტი, სახინკლე, სამწვადე,
+                  სახაჭაპურე, პიცერია, გასტროპაბი, ლაუნჯი და ღვინის ბარი.
+                  სისტემა ფარავს ნედლეულის დამუშავებას, ტემპერატურულ რეჟიმებს,
+                  დავარგებასა და ჯვარედინი დაბინძურების პრევენციას.
+                </p>
+              </article>
+
+              <article class="about-card">
+                <h3 data-i18n="haccp_cat3_title">
+                  კაფეები, სწრაფი კვება და ქუჩის ფორმატები
+                </h3>
+                <p data-i18n="haccp_cat3_desc">
+                  კაფეები, ყავახანები, საშაურმეები, ბურგერ-ბარები, ფუდ-კორტის
+                  სტენდები, ფუდ-ტრაკები, სეზონური ჯიხურები, ნაყინისა და ფრეშის
+                  წერტილები. ვითვალისწინებთ მცირე ფართის, საერთო ზონების,
+                  წყალმომარაგების, ცივი ჯაჭვისა და აპარატურის სანიტარიის
+                  შეზღუდვებს.
+                </p>
+              </article>
+
+              <article class="about-card">
+                <h3 data-i18n="haccp_cat4_title">
+                  კეიტერინგი და ინსტიტუციური კვება
+                </h3>
+                <p data-i18n="haccp_cat4_desc">
+                  ივენთ-კეიტერინგი, კორპორატიული სასადილოები, სკოლების, ბაღებისა
+                  და უნივერსიტეტების კვების ბლოკები, საავადმყოფოებისა და მოხუცთა
+                  თავშესაფრების სამზარეულოები, საბორტო და სარკინიგზო კვება. აქ
+                  მთავარია ტრანსპორტირება, გაცემის ტემპერატურა, cook-chill /
+                  cook-freeze ციკლი და მოწყვლადი ჯგუფების დაცვა.
+                </p>
+              </article>
+            </div>
+          </div>
+
+          <div class="about-approach subpage-block">
+            <h3 data-i18n="haccp_special_title">
+              არასტანდარტული ფორმატები, რომლებსაც ცალკე მიდგომა სჭირდება
+            </h3>
+            <ul class="check-list" style="margin-top: 12px">
+              <li data-i18n-html="haccp_sp_1">
+                <strong>Dark kitchen / cloud kitchen:</strong> მიტანაზე
+                ორიენტირებული პროცესი, შეფუთვა, ალერგენების მარკირება და
+                კურიერის ლოჯისტიკა.
+              </li>
+              <li data-i18n-html="haccp_sp_2">
+                <strong>ცენტრალური სამზარეულო:</strong> ფილიალების მომარაგება
+                ბაზებითა და ნახევარფაბრიკატებით, საწარმოო ნაკადების გამიჯვნით.
+              </li>
+              <li data-i18n-html="haccp_sp_3">
+                <strong>საცხობი და საკონდიტრო:</strong> ადგილზე გაყიდვისა და
+                საბითუმო მიწოდების განსხვავებული სქემები.
+              </li>
+              <li data-i18n-html="haccp_sp_4">
+                <strong>სუპერმარკეტის მზა კვების კუთხე:</strong> ცხელი ხაზისა და
+                სალათ-ბარის მართვა საზოგადოებრივი კვების წესებით.
+              </li>
+              <li data-i18n-html="haccp_sp_5">
+                <strong>სასმლის ბარი:</strong> ყინულის, წყლის, ნედლი
+                ინგრედიენტებისა და ჭურჭლის ჰიგიენის კონტროლი.
+              </li>
+            </ul>
+          </div>
+
+          <div class="subpage-block">
+            <h2 class="subpage-block-title" data-i18n="haccp_sectors_title">
+              სექტორული მიმართულებები
+            </h2>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th data-i18n="haccp_th_sector">სექტორი</th>
+                    <th data-i18n="haccp_th_scope">რას მოიცავს მომსახურება</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <strong data-i18n="haccp_sec1_name"
+                        >HoReCa სექტორი</strong
+                      >
+                    </td>
+                    <td data-i18n="haccp_sec1_desc">
+                      რესტორნები, კაფეები, სასტუმროების კვების ბლოკები და კვების
+                      სხვა ობიექტები
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong data-i18n="haccp_sec2_name"
+                        >კვების პროდუქტების მწარმოებლები</strong
+                      >
+                    </td>
+                    <td data-i18n="haccp_sec2_desc">
+                      სხვადასხვა პროფილის საწარმოები, ხორცისა და ფრინველის
+                      გადამამუშავებელი ობიექტები, საცხობები და სხვა
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <strong data-i18n="haccp_sec3_name"
+                        >სავაჭრო და სასაწყობე ინფრასტრუქტურა</strong
+                      >
+                    </td>
+                    <td data-i18n="haccp_sec3_desc">
+                      სპეციალიზებული მარკეტები, სარეალიზაციო ობიექტები და
+                      სასაწყობე მეურნეობები
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="subpage-block">
+            <h2 class="subpage-block-title" data-i18n="haccp_12_title">
+              HACCP-ის 12 ნაბიჯი: როგორ იქმნება და იმართება სურსათის უვნებლობის
+              სისტემა
+            </h2>
+            <p
+              style="color: var(--text-muted); margin-bottom: 18px"
+              data-i18n="haccp_12_sub"
+            >
+              HACCP-ის (Hazard Analysis and Critical Control Points) 12 ნაბიჯი
+              მოიცავს 5 მოსამზადებელ ეტაპს და HACCP-ის 7 ძირითად პრინციპს.
+            </p>
+
+            <div class="about-approach">
+              <h3 data-i18n="haccp_prep_title">
+                მოსამზადებელი ეტაპები (1–5 ნაბიჯები)
+              </h3>
+              <ul class="check-list" style="margin-top: 12px">
+                <li data-i18n-html="haccp_step_1">
+                  <strong>1. HACCP გუნდის შექმნა:</strong> მულტიდისციპლინური
+                  გუნდის დაკომპლექტება, რომელსაც აქვს ცოდნა და გამოცდილება
+                  კონკრეტული პროდუქტის, ტექნოლოგიური პროცესებისა და მასთან
+                  დაკავშირებული საფრთხეების შესახებ.
+                </li>
+                <li data-i18n-html="haccp_step_2">
+                  <strong>2. პროდუქტის აღწერა:</strong> ნედლეულის,
+                  ინგრედიენტების, შემადგენლობის, ფიზიკურ-ქიმიური და
+                  მიკრობიოლოგიური მახასიათებლების, შეფუთვის, შენახვისა და
+                  განაწილების პირობების, ასევე ვარგისიანობის ვადის სრული აღწერა.
+                </li>
+                <li data-i18n-html="haccp_step_3">
+                  <strong
+                    >3. პროდუქტის მოსალოდნელი გამოყენების განსაზღვრა:</strong
+                  >
+                  იმის დადგენა, თუ როგორ მოიხმარს პროდუქტს მომხმარებელი
+                  (საჭიროებს თუ არა თერმულ დამუშავებას) და რომელი ჯგუფებისთვისაა
+                  განკუთვნილი (მათ შორის, მოწყვლადი მომხმარებლებისთვის).
+                </li>
+                <li data-i18n-html="haccp_step_4">
+                  <strong>4. ნაკადური სქემის შედგენა:</strong> ტექნოლოგიური
+                  პროცესის ყველა ეტაპის თანმიმდევრული ასახვა — ნედლეულის
+                  მიღებიდან მზა პროდუქტის რეალიზაციამდე ან გაგზავნამდე
+                  (დროითი/სივრცული ნაკადების გათვალისწინებით).
+                </li>
+                <li data-i18n-html="haccp_step_5">
+                  <strong>5. ნაკადური სქემის დამოწმება ადგილზე:</strong>
+                  შედგენილი სქემის რეალურ ოპერაციებთან შედარება და გადამოწმება
+                  უშუალოდ საწარმოო ან სამზარეულო სივრცეში, სამუშაო პროცესის
+                  მიმდინარეობისას.
+                </li>
+              </ul>
+            </div>
+
+            <div class="table-responsive" style="margin-top: 24px">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th data-i18n="haccp_th_step">ნაბიჯი</th>
+                    <th data-i18n="haccp_th_principle">პრინციპი</th>
+                    <th data-i18n="haccp_th_content">შინაარსი</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <span class="table-badge" data-i18n="haccp_p6_badge"
+                        >ნაბიჯი 6</span
+                      >
+                    </td>
+                    <td>
+                      <strong data-i18n="haccp_p6_title"
+                        >საფრთხეების ანალიზი (პრინციპი 1)</strong
+                      >
+                    </td>
+                    <td data-i18n="haccp_p6_desc">
+                      ყველა პოტენციური ბიოლოგიური, ქიმიური და ფიზიკური საფრთხის
+                      იდენტიფიცირება, მათი წარმოშობის ალბათობისა და სიმძიმის
+                      შეფასება, და პრევენციული / საკონტროლო ზომების განსაზღვრა.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <span class="table-badge" data-i18n="haccp_p7_badge"
+                        >ნაბიჯი 7</span
+                      >
+                    </td>
+                    <td>
+                      <strong data-i18n="haccp_p7_title"
+                        >კრიტიკული საკონტროლო წერტილების (CCP) განსაზღვრა
+                        (პრინციპი 2)</strong
+                      >
+                    </td>
+                    <td data-i18n="haccp_p7_desc">
+                      იმ ეტაპების ან ოპერაციების დადგენა, სადაც კონტროლი
+                      აუცილებელია საფრთხის თავიდან ასაცილებლად, აღმოსაფხვრელად
+                      ან მისაღებ დონემდე შესამცირებლად (გამიჯვნა წინაპირობის
+                      პროგრამების — PRP / OPRP — ზომებისგან).
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <span class="table-badge" data-i18n="haccp_p8_badge"
+                        >ნაბიჯი 8</span
+                      >
+                    </td>
+                    <td>
+                      <strong data-i18n="haccp_p8_title"
+                        >კრიტიკული ზღვრების დადგენა (პრინციპი 3)</strong
+                      >
+                    </td>
+                    <td data-i18n="haccp_p8_desc">
+                      თითოეული CCP-ისთვის გაზომვადი და კონკრეტული ზღვრული
+                      მაჩვენებლების განსაზღვრა (მაგალითად, ტემპერატურა, დრო, pH,
+                      აქტიური წყალი aw და სხვა), რომლებიც გამოყოფს უსაფრთხო
+                      მდგომარეობას არაუსაფრთხოსგან.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <span class="table-badge" data-i18n="haccp_p9_badge"
+                        >ნაბიჯი 9</span
+                      >
+                    </td>
+                    <td>
+                      <strong data-i18n="haccp_p9_title"
+                        >მონიტორინგის სისტემის დანერგვა (პრინციპი 4)</strong
+                      >
+                    </td>
+                    <td data-i18n="haccp_p9_desc">
+                      დაკვირვებებისა და გაზომვების თანმიმდევრული პროცედურების
+                      ჩამოყალიბება იმის დასადასტურებლად, რომ CCP იმყოფება
+                      კონტროლის ქვეშ (რა, როგორ, სად, როდის და ვინ აკონტროლებს).
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <span class="table-badge" data-i18n="haccp_p10_badge"
+                        >ნაბიჯი 10</span
+                      >
+                    </td>
+                    <td>
+                      <strong data-i18n="haccp_p10_title"
+                        >მაკორექტირებელი ქმედებების განსაზღვრა (პრინციპი
+                        5)</strong
+                      >
+                    </td>
+                    <td data-i18n="haccp_p10_desc">
+                      წინასწარ განსაზღვრული ქმედებების ჩამონათვალი იმ
+                      შემთხვევისთვის, როდესაც მონიტორინგი აჩვენებს კრიტიკული
+                      ზღვრიდან გადახრას — პროდუქტის მართვა, მიზეზის აღმოფხვრა და
+                      კონტროლის აღდგენა.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <span class="table-badge" data-i18n="haccp_p11_badge"
+                        >ნაბიჯი 11</span
+                      >
+                    </td>
+                    <td>
+                      <strong data-i18n="haccp_p11_title"
+                        >ვერიფიკაციის პროცედურების დანერგვა (პრინციპი 6)</strong
+                      >
+                    </td>
+                    <td data-i18n="haccp_p11_desc">
+                      სისტემის ეფექტიანობისა და გეგმასთან შესაბამისობის
+                      გადამოწმების მეთოდები (შიდა აუდიტი, ლაბორატორიული
+                      ტესტირება, ჩანაწერების ანალიზი და ვალიდაციის პროცესებთან
+                      დაკავშირებული შემოწმებები).
+                    </td>
+                  </tr>
+                  <tr>
+                    <td>
+                      <span class="table-badge" data-i18n="haccp_p12_badge"
+                        >ნაბიჯი 12</span
+                      >
+                    </td>
+                    <td>
+                      <strong data-i18n="haccp_p12_title"
+                        >დოკუმენტაციისა და ჩანაწერების წარმოება (პრინციპი
+                        7)</strong
+                      >
+                    </td>
+                    <td data-i18n="haccp_p12_desc">
+                      პროცედურების, ინსტრუქციების, გეგმებისა და ყოველდღიური
+                      საოპერაციო ჟურნალების მოწესრიგებული წარმოება და შენახვა,
+                      რაც ადასტურებს სისტემის ფუნქციონირებასა და მიკვლევადობას.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="cta-banner">
+            <div class="cta-banner-text">
+              <h3 data-i18n="haccp_cta_title">დავგეგმოთ პირველადი შეფასება</h3>
+              <p data-i18n="haccp_cta_desc">
+                მოგვწერეთ ობიექტის ფორმატი, ქალაქი და მენიუს მოკლე აღწერა —
+                შევაფასებთ სამუშაოს მოცულობას და შემოგთავაზებთ კონკრეტულ გეგმას.
+              </p>
+            </div>
+            <a
+              href="index.html#contact"
+              class="btn btn-primary"
+              data-i18n="btn_contact_us"
+              >დაგვიკავშირდით →</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-contacts">
+          <a href="tel:+995555637701" class="footer-link"
+            >📞 +995 555 63 77 01</a
+          >
+          <a href="mailto:zaurigorgiladze@mail.ru" class="footer-link"
+            >✉️ zaurigorgiladze@mail.ru</a
+          >
+          <a
+            href="https://maps.app.goo.gl/2ACKCvF8bZUZnSS99"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-link"
+            data-i18n="contact_loc"
+          >
+            📍 ვაჟა ფშაველას 98, ქ. ბათუმი
+          </a>
+        </div>
+        <p class="footer-copy">
+          © 2026 HACCP Guard.
+          <span data-i18n="footer_rights">ყველა უფლება დაცულია.</span>
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
