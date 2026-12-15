@@ -980,7 +980,11 @@ function setLanguage(lang) {
     }
   });
 
-  if (dict.page_title) {
+  const titleEl = document.querySelector("title[data-i18n]");
+  if (titleEl) {
+    const titleKey = titleEl.getAttribute("data-i18n");
+    if (dict[titleKey]) document.title = dict[titleKey];
+  } else if (dict.page_title) {
     document.title = dict.page_title;
   }
 
@@ -1021,9 +1025,6 @@ window.addEventListener("resize", () => {
     closeLangMenu();
   }
 });
-
-const savedLang = localStorage.getItem("haccp_lang") || "ka";
-setLanguage(savedLang);
 
 // 2. Mobile Navigation Toggle
 const mobileToggle = document.getElementById("mobileToggle");
@@ -1225,14 +1226,4 @@ function detectInitialLang() {
   return "ka";
 }
 
-// ენის ღილაკების event listener-ები (შენი არსებული კოდი)
-langBtns.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    const selectedLang = btn.dataset.lang;
-    applyLanguage(selectedLang);
-  });
-});
-
-// გვერდის პირველ ჩატვირთვაზე ენის გამოყენება:
-const initialLang = detectInitialLang();
-applyLanguage(initialLang);
+setLanguage(detectInitialLang());
