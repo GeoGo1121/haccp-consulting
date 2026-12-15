@@ -111,7 +111,28 @@
             </div>
           </div>
 
-          <a href="tel:+995555637701" class="phone-link">+995 555 63 77 01</a>
+          <span class="phone-dropdown-wrap">
+            <button
+              type="button"
+              class="phone-link phone-trigger"
+              data-phone="+995555637701"
+              aria-expanded="false"
+            >
+              📞 +995 555 63 77 01 ▾
+            </button>
+
+            <div class="phone-menu" role="menu">
+              <a href="tel:+995555637701" data-i18n="phone_call">დარეკვა</a>
+              <button
+                type="button"
+                class="copy-phone-btn"
+                data-phone="+995555637701"
+                data-i18n="phone_copy"
+              >
+                დაკოპირება
+              </button>
+            </div>
+          </span>
 
           <button
             type="button"
@@ -576,9 +597,30 @@
             </p>
             <ul class="contact-details">
               <li>
-                <a href="tel:+995555637701" class="phone-link"
-                  >📞 +995 555 63 77 01</a
-                >
+                <span class="phone-dropdown-wrap">
+                  <button
+                    type="button"
+                    class="phone-link phone-trigger"
+                    data-phone="+995555637701"
+                    aria-expanded="false"
+                  >
+                    📞 +995 555 63 77 01 ▾
+                  </button>
+
+                  <div class="phone-menu" role="menu">
+                    <a href="tel:+995555637701" data-i18n="phone_call"
+                      >დარეკვა</a
+                    >
+                    <button
+                      type="button"
+                      class="copy-phone-btn"
+                      data-phone="+995555637701"
+                      data-i18n="phone_copy"
+                    >
+                      დაკოპირება
+                    </button>
+                  </div>
+                </span>
               </li>
               <li class="email-dropdown-wrap">
                 <button
@@ -635,23 +677,14 @@
               <label for="businessType" data-i18n="form_type_label"
                 >ობიექტის ტიპი</label
               >
-              <select id="businessType" required>
-                <option value="restaurant" data-i18n="opt_rest">
-                  რესტორანი / კაფე
-                </option>
-                <option value="bakery" data-i18n="opt_bakery">
-                  საცხობი / საკონდიტრო
-                </option>
-                <option value="butcher" data-i18n="opt_butcher">
-                  ხორცის მაღაზია / წარმოება
-                </option>
-                <option value="hotel" data-i18n="opt_hotel">
-                  სასტუმრო / ქეითერინგი
-                </option>
-                <option value="market" data-i18n="opt_market">
-                  სუპერმარკეტი / სასურსათო მაღაზია
-                </option>
-              </select>
+              <input
+                type="text"
+                id="businessType"
+                name="obieqti"
+                placeholder="მაგ.: რესტორანი, საცხობი, ხორცის გადამამუშავებელი საამქრო"
+                data-i18n-placeholder="form_type_placeholder"
+                required
+              />
             </div>
 
             <div class="form-group">
@@ -661,8 +694,23 @@
               <input
                 type="text"
                 id="clientName"
-                placeholder="გიორგი გიორგაძე / შპს გიორგი"
+                name="Saxeli_/_Kompania"
+                placeholder="გიორგი გორგილაძე / შპს გიორგი"
                 data-i18n-placeholder="form_name_placeholder"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="clientEmail" data-i18n="form_email_label"
+                >ელფოსტა</label
+              >
+              <input
+                type="email"
+                id="clientEmail"
+                name="Email"
+                placeholder="name@company.ge"
+                data-i18n-placeholder="form_email_placeholder"
                 required
               />
             </div>
@@ -674,9 +722,23 @@
               <input
                 type="tel"
                 id="clientPhone"
+                name="Tel:"
                 placeholder="+995 5XX XX XX XX"
                 required
               />
+            </div>
+
+            <div class="form-group">
+              <label for="clientMessage" data-i18n="form_message_label"
+                >დამატებითი ინფორმაცია (სურვილისამებრ)</label
+              >
+              <textarea
+                id="clientMessage"
+                name="Info"
+                rows="3"
+                placeholder="ქალაქი, საქმიანობის ან მენიუს მოკლე აღწერა, შემოწმების ვადები..."
+                data-i18n-placeholder="form_message_placeholder"
+              ></textarea>
             </div>
 
             <button
@@ -695,9 +757,28 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <div class="footer-contacts">
-          <a href="tel:+995555637701" class="footer-link"
-            >📞 +995 555 63 77 01</a
-          >
+          <span class="phone-dropdown-wrap">
+            <button
+              type="button"
+              class="phone-link phone-trigger"
+              data-phone="+995555637701"
+              aria-expanded="false"
+            >
+              📞 +995 555 63 77 01 ▾
+            </button>
+
+            <div class="phone-menu" role="menu">
+              <a href="tel:+995555637701" data-i18n="phone_call">დარეკვა</a>
+              <button
+                type="button"
+                class="copy-phone-btn"
+                data-phone="+995555637701"
+                data-i18n="phone_copy"
+              >
+                დაკოპირება
+              </button>
+            </div>
+          </span>
           <a href="mailto:zaurigorgiladze@mail.ru" class="footer-link"
             >✉️ zaurigorgiladze@mail.ru</a
           >

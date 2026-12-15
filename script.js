@@ -23,7 +23,7 @@ const translations = {
     hero_title: "სურსათის უვნებლობა - თქვენი ბიზნესის წარმატების საფუძველი",
     hero_desc: "სურსათის უვნებლობისა და HACCP სისტემების საკონსულტაციო-საინფორმაციო მომსახურების ჯგუფი",
     hero_btn_primary: "დაგვიკავშირდით →",
-    hero_btn_secondary: "ნახე ნიმუში",
+    hero_btn_secondary: "პაკეტის შემადგენლობა",
     hero_trust_caption: "ენდობა 1,500+ ქართული ბიზნესი",
     badge_nfa: "✓ სურსათის ეროვნული სააგენტო",
     hero_srv_heading: "ჩვენი მომსახურება",
@@ -56,7 +56,7 @@ const translations = {
     ind_5: "სასტუმროები და ქეითერინგი",
     ind_6: "მარკეტები და სუპერმარკეტები",
     samples_eyebrow: "დოკუმენტაციის სტრუქტურა",
-    samples_title: "დაათვალიერეთ დოკუმენტაციის პაკეტი",
+    samples_title: "რას მოიცავს ჩვენი სრული პაკეტი",
     tab_1: "ძირითადი HACCP გეგმა",
     tab_2: "ყოველდღიური ჟურნალები",
     tab_3: "სანიტარია და SOP",
@@ -95,15 +95,16 @@ const translations = {
     email_copy: "მეილის კოპირება",
     email_copied: "✓ დაკოპირებულია!",
     form_type_label: "ობიექტის ტიპი",
-    opt_rest: "რესტორანი / კაფე",
-    opt_bakery: "საცხობი / საკონდიტრო",
-    opt_butcher: "ხორცის მაღაზია / წარმოება",
-    opt_hotel: "სასტუმრო / ქეითერინგი",
-    opt_market: "სუპერმარკეტი / სასურსათო მაღაზია",
+    form_type_placeholder: "მაგ.: რესტორანი, საცხობი, ხორცის გადამამუშავებელი საამქრო",
     form_name_label: "სახელი და გვარი / კომპანია",
-    form_name_placeholder: "გიორგი გიორგაძე / შპს გიორგი",
+    form_name_placeholder: "გიორგი გორგილაძე / შპს გიორგი",
+    form_email_label: "ელფოსტა",
+    form_email_placeholder: "name@company.ge",
     form_phone_label: "ტელეფონის ნომერი",
+    form_message_label: "დამატებითი ინფორმაცია (სურვილისამებრ)",
+    form_message_placeholder: "ქალაქი, საქმიანობის ან მენიუს მოკლე აღწერა, შემოწმების ვადები...",
     form_submit: "მოთხოვნის გაგზავნა",
+    form_error: "გთხოვთ შეავსოთ ყველა სავალდებულო ველი სწორად.",
     form_success: "✓ მადლობა! თქვენი მოთხოვნა მიღებულია. მალე დაგიკავშირდებით.",
     footer_rights: "ყველა უფლება დაცულია.",
     srv_card_1_title: "HACCP სისტემის დანერგვა",
@@ -282,6 +283,10 @@ const translations = {
     upd_h_3: "<strong>მზაობა აუდიტისა და შემოწმებისთვის:</strong> განახლებული მოთხოვნები ინტეგრირდება ყოველდღიურ მუშაობასა და შიდა/საბოლოო აუდიტის შემოწმებაში.",
     upd_cta_title: "გადაამოწმეთ თქვენი ობიექტის შესაბამისობა",
     upd_cta_desc: "სურსათის უვნებლობის მოთხოვნები დინამიკურია — დაგვიკავშირდით, რათა ერთად გადავამოწმოთ თქვენი ობიექტის დოკუმენტაცია, ეტიკეტები და პროცესები მოქმედ რეგულაციებთან შესაბამისობაში.",
+    form_sending: "იგზავნება...",
+    phone_call: "დარეკვა",
+    phone_copy: "დაკოპირება",
+    phone_copied: "✓ დაკოპირდა!",
   },
   ru: {
     page_title: "HACCP Guard — Системы пищевой безопасности и документация",
@@ -308,7 +313,7 @@ const translations = {
     hero_title: "Пищевая безопасность — основа успеха вашего бизнеса",
     hero_desc: "Консультационно-информационная группа по пищевой безопасности и системам HACCP",
     hero_btn_primary: "Свяжитесь с нами →",
-    hero_btn_secondary: "Смотреть образец",
+    hero_btn_secondary: "Состав пакета",
     hero_trust_caption: "Нам доверяют 1,500+ компаний в Грузии",
     badge_nfa: "✓ Нац. агентство продовольствия",
     hero_srv_heading: "Наши услуги",
@@ -341,7 +346,7 @@ const translations = {
     ind_5: "Отели и кейтеринг",
     ind_6: "Маркеты и супермаркеты",
     samples_eyebrow: "Структура документации",
-    samples_title: "Ознакомьтесь с составом пакета",
+    samples_title: "Что включает наш полный пакет",
     tab_1: "Основной план HACCP",
     tab_2: "Ежедневные журналы",
     tab_3: "Санитария и SOP",
@@ -380,15 +385,16 @@ const translations = {
     email_copy: "Скопировать email",
     email_copied: "✓ Скопировано!",
     form_type_label: "Тип объекта",
-    opt_rest: "Ресторан / Кафе",
-    opt_bakery: "Пекарня / Кондитерская",
-    opt_butcher: "Мясной магазин / Цех",
-    opt_hotel: "Отель / Кейтеринг",
-    opt_market: "Супермаркет / Продуктовый магазин",
+    form_type_placeholder: "Напр.: ресторан, пекарня, цех переработки мяса",
     form_name_label: "Имя и фамилия / Компания",
     form_name_placeholder: "Георгий Георгадзе / ООО Георгий",
+    form_email_label: "Электронная почта",
+    form_email_placeholder: "name@company.ge",
     form_phone_label: "Номер телефона",
+    form_message_label: "Дополнительная информация (по желанию)",
+    form_message_placeholder: "Город, краткое описание деятельности или меню, сроки проверки...",
     form_submit: "Отправить заявку",
+    form_error: "Пожалуйста, корректно заполните все обязательные поля.",
     form_success: "✓ Спасибо! Ваша заявка принята. Мы скоро свяжемся с вами.",
     footer_rights: "Все права защищены.",
     srv_card_1_title: "Внедрение системы HACCP",
@@ -592,6 +598,10 @@ const translations = {
     upd_h_3: "<strong>Готовность к аудиту и проверке:</strong> обновленные требования интегрируются в ежедневную работу и внутренний/финальный аудит.",
     upd_cta_title: "Проверьте соответствие вашего объекта",
     upd_cta_desc: "Требования пищевой безопасности динамичны — свяжитесь с нами, чтобы вместе проверить документацию, этикетки и процессы вашего объекта на соответствие действующим регламентам.",
+    form_sending: "Отправка...",
+    phone_call: "Позвонить",
+    phone_copy: "Скопировать",
+    phone_copied: "✓ Скопировано!",
   },
   en: {
     page_title: "HACCP Guard — Food Safety Systems & Documentation",
@@ -618,7 +628,7 @@ const translations = {
     hero_title: "Food Safety — The Foundation of Your Business Success",
     hero_desc: "Food safety and HACCP systems consulting and information service group",
     hero_btn_primary: "Contact Us →",
-    hero_btn_secondary: "View Sample",
+    hero_btn_secondary: "Package Contents",
     hero_trust_caption: "Trusted by 1,500+ businesses in Georgia",
     badge_nfa: "✓ National Food Agency",
     hero_srv_heading: "Our Services",
@@ -651,7 +661,7 @@ const translations = {
     ind_5: "Hotels & Catering",
     ind_6: "Markets & Supermarkets",
     samples_eyebrow: "Documentation Structure",
-    samples_title: "Explore the Documentation Package",
+    samples_title: "What Our Full Package Includes",
     tab_1: "Core HACCP Plan",
     tab_2: "Daily Logs",
     tab_3: "Sanitation & SOPs",
@@ -690,15 +700,16 @@ const translations = {
     email_copy: "Copy email",
     email_copied: "✓ Copied!",
     form_type_label: "Facility Type",
-    opt_rest: "Restaurant / Cafe",
-    opt_bakery: "Bakery / Pastry Shop",
-    opt_butcher: "Butcher Shop / Meat Processing",
-    opt_hotel: "Hotel / Catering",
-    opt_market: "Supermarket / Grocery Store",
+    form_type_placeholder: "E.g.: restaurant, bakery, meat processing facility",
     form_name_label: "Full Name / Company",
     form_name_placeholder: "Giorgi Giorgadze / LLC Giorgi",
+    form_email_label: "Email",
+    form_email_placeholder: "name@company.ge",
     form_phone_label: "Phone Number",
+    form_message_label: "Additional Information (Optional)",
+    form_message_placeholder: "City, brief overview of operations or menu, inspection timeline...",
     form_submit: "Send Request",
+    form_error: "Please fill out all required fields accurately.",
     form_success: "✓ Thank you! Your request has been received. We will contact you shortly.",
     footer_rights: "All rights reserved.",
     srv_card_1_title: "HACCP System Implementation",
@@ -902,6 +913,10 @@ const translations = {
     upd_h_3: "<strong>Audit & Inspection Readiness:</strong> updated rules are integrated into daily routines and internal/final audit checklists.",
     upd_cta_title: "Verify Your Facility's Compliance",
     upd_cta_desc: "Food safety regulations evolve — contact us to review your facility's documentation, labels, and processes against current rules.",
+    form_sending: "Sending...",
+    phone_call: "Call",
+    phone_copy: "Copy",
+    phone_copied: "✓ Copied!",
   }
 };
 
@@ -1049,17 +1064,66 @@ accordionItems.forEach((item) => {
   });
 });
 
-// 5. Quote Request Form Feedback
+// 5. Quote Request Form Submission (Web3Forms)
 const quoteForm = document.getElementById("quoteForm");
 const formStatus = document.getElementById("formStatus");
+const WEB3FORMS_ACCESS_KEY = "2b7d5471-d304-4922-a1f5-b04c47926473";
 
 if (quoteForm && formStatus) {
-  quoteForm.addEventListener("submit", (e) => {
+  quoteForm.addEventListener("submit", async (e) => {
     e.preventDefault();
+
     const currentLang = localStorage.getItem("haccp_lang") || "ka";
     const dict = translations[currentLang] || translations.ka;
-    formStatus.textContent = dict.form_success;
-    quoteForm.reset();
+
+    const businessType = document.getElementById("businessType")?.value.trim() || "";
+    const clientName = document.getElementById("clientName")?.value.trim() || "";
+    const clientEmail = document.getElementById("clientEmail")?.value.trim() || "";
+    const clientPhone = document.getElementById("clientPhone")?.value.trim() || "";
+    const clientMessage = document.getElementById("clientMessage")?.value.trim() || "";
+
+    if (!businessType || !clientName || !clientEmail || !clientPhone) {
+      formStatus.classList.add("is-error");
+      formStatus.textContent = dict.form_error || "გთხოვთ შეავსოთ ყველა სავალდებულო ველი.";
+      return;
+    }
+
+    const submitBtn = quoteForm.querySelector('button[type="submit"]');
+    if (submitBtn) submitBtn.disabled = true;
+
+    formStatus.classList.remove("is-error");
+    formStatus.textContent = dict.form_sending || "იგზავნება...";
+
+    const formData = new FormData(quoteForm);
+    formData.append("access_key", WEB3FORMS_ACCESS_KEY);
+    formData.append(
+      "subject",
+      `ახალი განაცხადი — HACCP Guard | ${businessType} — ${clientName}`
+    );
+    formData.append("from_name", clientName);
+    formData.append("replyto", clientEmail);
+
+    try {
+      const response = await fetch("https://api.web3forms.com/submit", {
+        method: "POST",
+        body: formData
+      });
+      const result = await response.json();
+
+      if (result.success) {
+        formStatus.classList.remove("is-error");
+        formStatus.textContent = dict.form_success;
+        quoteForm.reset();
+      } else {
+        formStatus.classList.add("is-error");
+        formStatus.textContent = dict.form_error || "გაგზავნისას მოხდა შეცდომა.";
+      }
+    } catch (error) {
+      formStatus.classList.add("is-error");
+      formStatus.textContent = dict.form_error || "კავშირის შეცდომა, სცადეთ თავიდან.";
+    } finally {
+      if (submitBtn) submitBtn.disabled = false;
+    }
   });
 }
 
@@ -1095,3 +1159,55 @@ if (copyEmailBtn) {
     });
   });
 }
+
+// 7. Phone Dropdown & Copy
+const phoneWraps = document.querySelectorAll(".phone-dropdown-wrap");
+
+function closeAllPhoneMenus(exceptWrap = null) {
+  phoneWraps.forEach((wrap) => {
+    if (wrap !== exceptWrap) {
+      const menu = wrap.querySelector(".phone-menu");
+      const trigger = wrap.querySelector(".phone-trigger");
+      if (menu) menu.classList.remove("open");
+      if (trigger) trigger.setAttribute("aria-expanded", "false");
+    }
+  });
+}
+
+phoneWraps.forEach((wrap) => {
+  const trigger = wrap.querySelector(".phone-trigger");
+  const menu = wrap.querySelector(".phone-menu");
+  const copyBtn = wrap.querySelector(".copy-phone-btn");
+
+  if (trigger && menu) {
+    trigger.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const willOpen = !menu.classList.contains("open");
+      closeAllPhoneMenus(wrap);
+      menu.classList.toggle("open", willOpen);
+      trigger.setAttribute("aria-expanded", String(willOpen));
+    });
+  }
+
+  if (copyBtn) {
+    copyBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      const phone = copyBtn.dataset.phone || "+995555637701";
+      const currentLang = localStorage.getItem("haccp_lang") || "ka";
+      const dict = translations[currentLang] || translations.ka;
+
+      navigator.clipboard.writeText(phone).then(() => {
+        copyBtn.textContent = dict.phone_copied;
+        setTimeout(() => {
+          copyBtn.textContent = dict.phone_copy;
+          if (menu) menu.classList.remove("open");
+          if (trigger) trigger.setAttribute("aria-expanded", "false");
+        }, 1500);
+      });
+    });
+  }
+});
+
+document.addEventListener("click", () => {
+  closeAllPhoneMenus();
+});

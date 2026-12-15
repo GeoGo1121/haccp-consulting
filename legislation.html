@@ -111,7 +111,28 @@
             </div>
           </div>
 
-          <a href="tel:+995555637701" class="phone-link">+995 555 63 77 01</a>
+          <span class="phone-dropdown-wrap">
+            <button
+              type="button"
+              class="phone-link phone-trigger"
+              data-phone="+995555637701"
+              aria-expanded="false"
+            >
+              📞 +995 555 63 77 01 ▾
+            </button>
+
+            <div class="phone-menu" role="menu">
+              <a href="tel:+995555637701" data-i18n="phone_call">დარეკვა</a>
+              <button
+                type="button"
+                class="copy-phone-btn"
+                data-phone="+995555637701"
+                data-i18n="phone_copy"
+              >
+                დაკოპირება
+              </button>
+            </div>
+          </span>
           <button
             type="button"
             class="mobile-toggle"
@@ -402,9 +423,28 @@
     <footer class="site-footer">
       <div class="container footer-inner">
         <div class="footer-contacts">
-          <a href="tel:+995555637701" class="footer-link"
-            >📞 +995 555 63 77 01</a
-          >
+          <span class="phone-dropdown-wrap">
+            <button
+              type="button"
+              class="phone-link phone-trigger"
+              data-phone="+995555637701"
+              aria-expanded="false"
+            >
+              📞 +995 555 63 77 01 ▾
+            </button>
+
+            <div class="phone-menu" role="menu">
+              <a href="tel:+995555637701" data-i18n="phone_call">დარეკვა</a>
+              <button
+                type="button"
+                class="copy-phone-btn"
+                data-phone="+995555637701"
+                data-i18n="phone_copy"
+              >
+                დაკოპირება
+              </button>
+            </div>
+          </span>
           <a href="mailto:zaurigorgiladze@mail.ru" class="footer-link"
             >✉️ zaurigorgiladze@mail.ru</a
           >

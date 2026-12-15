@@ -872,19 +872,31 @@ body {
 }
 
 .form-group input,
-.form-group select {
+.form-group select,
+.form-group textarea {
   width: 100%;
   padding: 12px 14px;
   border: 1px solid var(--border);
   border-radius: 8px;
   font-family: inherit;
   font-size: 15px;
+  line-height: 1.5;
+  color: var(--text-dark);
+  background-color: var(--bg-white);
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-group textarea {
+  min-height: 92px;
+  resize: vertical;
 }
 
 .form-group input:focus,
-.form-group select:focus {
+.form-group select:focus,
+.form-group textarea:focus {
   outline: none;
   border-color: var(--accent);
+  box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.14);
 }
 
 .form-status {
@@ -892,6 +904,10 @@ body {
   font-size: 14px;
   font-weight: 600;
   color: var(--accent-hover);
+}
+
+.form-status.is-error {
+  color: #B91C1C;
 }
 
 /* Footer */
@@ -950,12 +966,14 @@ body {
   border-radius: 2px;
 }
 
-.email-dropdown-wrap {
+.email-dropdown-wrap,
+.phone-dropdown-wrap {
   position: relative;
   display: inline-block;
 }
 
-.email-trigger {
+.email-trigger,
+.phone-trigger {
   background: none;
   border: none;
   font-family: inherit;
@@ -963,8 +981,9 @@ body {
   cursor: pointer;
   padding: 0;
 }
-
-.email-menu {
+/* email and phone dropdown copy/send wrap */
+.email-menu,
+.phone-menu {
   display: none;
   position: absolute;
   top: calc(100% + 8px);
@@ -975,17 +994,24 @@ body {
   border-radius: 10px;
   box-shadow: var(--shadow);
   padding: 6px;
-  z-index: 50;
+  z-index: 60;
 }
 
-.email-menu.open {
+.phone-menu {
+  min-width: 160px;
+}
+
+.email-menu.open,
+.phone-menu.open {
   display: flex;
   flex-direction: column;
   gap: 4px;
 }
 
 .email-menu a,
-.email-menu button {
+.email-menu button,
+.phone-menu a,
+.phone-menu button {
   display: block;
   width: 100%;
   text-align: left;
@@ -1003,9 +1029,48 @@ body {
 }
 
 .email-menu a:hover,
-.email-menu button:hover {
+.email-menu button:hover,
+.phone-menu a:hover,
+.phone-menu button:hover {
   background-color: var(--bg-soft);
   color: var(--accent);
+}
+
+.site-header .phone-menu {
+  left: auto;
+  right: 0;
+}
+
+.site-footer .phone-trigger {
+  color: #FFFFFF;
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.site-footer .phone-trigger:hover {
+  color: #5EEAD4;
+}
+
+/* ფუტერში მენიუ განზე (ჰორიზონტალურად) */
+.site-footer .phone-menu {
+  top: 50%;
+  left: calc(100% + 10px);
+  transform: translateY(-50%);
+  min-width: auto;
+  width: max-content;
+}
+
+.site-footer .phone-menu.open {
+  flex-direction: row;
+  align-items: center;
+  gap: 6px;
+}
+
+.site-footer .phone-menu a,
+.site-footer .phone-menu button {
+  width: auto;
+  white-space: nowrap;
+  padding: 7px 12px;
 }
 
 /* 3-Column Service Cards & Link Styling */
@@ -1268,6 +1333,19 @@ body {
 
   .cta-banner {
     padding: 26px 20px;
+  }
+
+  .cards-grid,
+  .industries-grid,
+  .steps-grid,
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .site-footer .phone-menu {
+    top: calc(100% + 8px);
+    left: 50%;
+    transform: translateX(-50%);
   }
 }
 
