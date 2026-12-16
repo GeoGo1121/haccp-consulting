@@ -55,29 +55,6 @@ const translations = {
     ind_4: "საწყობები",
     ind_5: "სასტუმროები და ქეითერინგი",
     ind_6: "მარკეტები და სუპერმარკეტები",
-    samples_eyebrow: "დოკუმენტაციის სტრუქტურა",
-    samples_title: "რას მოიცავს ჩვენი სრული პაკეტი",
-    tab_1: "ძირითადი HACCP გეგმა",
-    tab_2: "ყოველდღიური ჟურნალები",
-    tab_3: "სანიტარია და SOP",
-    tab_1_heading: "HACCP-ის 7 პრინციპზე დაფუძნებული დოკუმენტაცია",
-    tab_1_li1: "საფრთხეების ანალიზი",
-    tab_1_li2: "კრიტიკული საკონტროლო წერტილების (CCP) განსაზღვრა",
-    tab_1_li3: "კრიტიკული ზღვრების დადგენა",
-    tab_1_li4: "მონიტორინგის სისტემის ჩამოყალიბება",
-    tab_1_li5: "მაკორექტირებელი ქმედებების განსაზღვრა",
-    tab_1_li6: "ვერიფიკაციის პროცედურების დადგენა",
-    tab_1_li7: "დოკუმენტაციისა და ჩანაწერების წარმოება",
-    tab_2_heading: "საბეჭდი ყოველდღიური მონიტორინგის ფორმები",
-    tab_2_li1: "მაცივრებისა და საყინულეების ტემპერატურის ყოველდღიური აღრიცხვა",
-    tab_2_li2: "პერსონალის ჯანმრთელობისა და ჰიგიენის შემოწმების ჟურნალი",
-    tab_2_li3: "დასუფთავებისა და დეზინფექციის გრაფიკი",
-    tab_2_li4: "მავნებლების კონტროლისა და ნედლეულის მიღების ჟურნალები",
-    tab_3_heading: "სტანდარტული ოპერაციული პროცედურები (SOP)",
-    tab_3_li1: "ხელის დაბანისა და სპეცტანსაცმლის გამოყენების წესები",
-    tab_3_li2: "სამუშაო ზედაპირებისა და ინვენტარის რეცხვა-დეზინფექცია",
-    tab_3_li3: "ალერგენების მართვა და ჯვარედინი დაბინძურების თავიდან აცილება",
-    tab_3_li4: "ნარჩენების გატანისა და წყლის ხარისხის კონტროლი",
     contact_eyebrow: "დაგვიკავშირდით",
     contact_title: "მიიღეთ უფასო კონსულტაცია",
     contact_desc: "შეავსეთ ფორმა და ჩვენი სურსათის უვნებლობის სპეციალისტი დაგიკავშირდებათ.",
@@ -425,29 +402,6 @@ const translations = {
     ind_4: "Склады",
     ind_5: "Отели и кейтеринг",
     ind_6: "Маркеты и супермаркеты",
-    samples_eyebrow: "Структура документации",
-    samples_title: "Что включает наш полный пакет",
-    tab_1: "Основной план HACCP",
-    tab_2: "Ежедневные журналы",
-    tab_3: "Санитария и SOP",
-    tab_1_heading: "Документация на основе 7 принципов HACCP",
-    tab_1_li1: "Анализ опасностей",
-    tab_1_li2: "Определение критических контрольных точек (CCP)",
-    tab_1_li3: "Установление критических пределов",
-    tab_1_li4: "Формирование системы мониторинга",
-    tab_1_li5: "Определение корректирующих действий",
-    tab_1_li6: "Установление процедур верификации",
-    tab_1_li7: "Ведение документации и записей",
-    tab_2_heading: "Печатные формы ежедневного мониторинга",
-    tab_2_li1: "Ежедневный контроль температуры холодильников и морозильников",
-    tab_2_li2: "Журнал здоровья и личной гигиены персонала",
-    tab_2_li3: "График уборки и дезинфекции помещений",
-    tab_2_li4: "Журналы дезинсекции и приемки продовольственного сырья",
-    tab_3_heading: "Стандартные операционные процедуры (SOP)",
-    tab_3_li1: "Правила мытья рук и использования спецодежды",
-    tab_3_li2: "Мойка и дезинфекция рабочих поверхностей и инвентаря",
-    tab_3_li3: "Управление аллергенами и защита от перекрестного загрязнения",
-    tab_3_li4: "Вывоз отходов и контроль качества питьевой воды",
     contact_eyebrow: "Связаться с нами",
     contact_title: "Получите бесплатную консультацию",
     contact_desc: "Заполните форму, и наш специалист по пищевой безопасности свяжется с вами.",
@@ -820,29 +774,6 @@ const translations = {
     ind_4: "Warehouses",
     ind_5: "Hotels & Catering",
     ind_6: "Markets & Supermarkets",
-    samples_eyebrow: "Documentation Structure",
-    samples_title: "What Our Full Package Includes",
-    tab_1: "Core HACCP Plan",
-    tab_2: "Daily Logs",
-    tab_3: "Sanitation & SOPs",
-    tab_1_heading: "Documentation Based on the 7 Principles of HACCP",
-    tab_1_li1: "Hazard analysis",
-    tab_1_li2: "Determination of Critical Control Points (CCP)",
-    tab_1_li3: "Establishment of critical limits",
-    tab_1_li4: "Establishment of a monitoring system",
-    tab_1_li5: "Determination of corrective actions",
-    tab_1_li6: "Establishment of verification procedures",
-    tab_1_li7: "Documentation and record keeping",
-    tab_2_heading: "Printable Daily Monitoring Forms",
-    tab_2_li1: "Daily refrigerator and freezer temperature recording",
-    tab_2_li2: "Staff health and personal hygiene checklist",
-    tab_2_li3: "Cleaning and disinfection schedule",
-    tab_2_li4: "Pest control and raw material receiving logs",
-    tab_3_heading: "Standard Operating Procedures (SOP)",
-    tab_3_li1: "Handwashing and protective workwear guidelines",
-    tab_3_li2: "Washing and disinfection of work surfaces and equipment",
-    tab_3_li3: "Allergen management and cross-contamination prevention",
-    tab_3_li4: "Waste disposal and drinking water quality control",
     contact_eyebrow: "Contact Us",
     contact_title: "Get a Free Consultation",
     contact_desc: "Fill out the form and our food safety specialist will contact you.",
@@ -1276,22 +1207,6 @@ if (mobileToggle && mainNav) {
     link.addEventListener("click", () => mainNav.classList.remove("open"));
   });
 }
-
-// 3. Interactive Deliverables Tabs
-const tabButtons = document.querySelectorAll(".tab-btn");
-const tabPanels = document.querySelectorAll(".tab-panel");
-
-tabButtons.forEach((btn) => {
-  btn.addEventListener("click", () => {
-    const targetId = btn.dataset.tab;
-
-    tabButtons.forEach((b) => b.classList.remove("active"));
-    tabPanels.forEach((p) => p.classList.remove("active"));
-
-    btn.classList.add("active");
-    document.getElementById(targetId).classList.add("active");
-  });
-});
 
 // 5. Quote Request Form Submission (Web3Forms)
 const quoteForm = document.getElementById("quoteForm");
