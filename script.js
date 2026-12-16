@@ -19,7 +19,6 @@ const translations = {
     nav_services: "სერვისები",
     nav_samples: "მინუში",
     nav_industries: "სფეროები",
-    nav_faq: "კითხვები",
     hero_badge: "✓ სერტიფიცირებული ექსპერტიზა: HACCP-ის მენტორთა მომზადების USDA-ს 2024 წლის სერტიფიკატი.",
     hero_title: "სურსათის უვნებლობა - თქვენი ბიზნესის წარმატების საფუძველი",
     hero_desc: "სურსათის უვნებლობისა და HACCP სისტემების საკონსულტაციო-საინფორმაციო მომსახურების ჯგუფი",
@@ -79,14 +78,6 @@ const translations = {
     tab_3_li2: "სამუშაო ზედაპირებისა და ინვენტარის რეცხვა-დეზინფექცია",
     tab_3_li3: "ალერგენების მართვა და ჯვარედინი დაბინძურების თავიდან აცილება",
     tab_3_li4: "ნარჩენების გატანისა და წყლის ხარისხის კონტროლი",
-    faq_eyebrow: "ხშირად დასმული კითხვები",
-    faq_title: "პასუხები მთავარ კითხვებზე",
-    faq_q1: "რამდენ ხანში მზადდება HACCP დოკუმენტაცია?",
-    faq_a1: "სტანდარტული ობიექტებისთვის (რესტორანი, კაფე, საცხობი, მაღაზია) სრული პაკეტი მზადდება 10-დან 15 სამუშაო დღეში.",
-    faq_q2: "სავალდებულოა თუ არა HACCP მცირე ზომის კაფეებისა და მაღაზიებისთვის?",
-    faq_a2: "დიახ, საქართველოს კანონმდებლობით, სურსათის წარმოებასა და რეალიზაციაში ჩართული ყველა ბიზნესოპერატორი ვალდებულია ჰქონდეს დანერგილი HACCP-ის პრინციპებზე დაფუძნებული სისტემა.",
-    faq_q3: "დოკუმენტაცია ქართულ ენაზე ბარდება?",
-    faq_a3: "დიახ, სრული დოკუმენტაცია მზადდება ქართულ ენაზე სურსათის ეროვნული სააგენტოს მოთხოვნების შესაბამისად. სურვილის შემთხვევაში შესაძლებელია რუსული ან ინგლისური ვერსიის მომზადებაც.",
     contact_eyebrow: "დაგვიკავშირდით",
     contact_title: "მიიღეთ უფასო კონსულტაცია",
     contact_desc: "შეავსეთ ფორმა და ჩვენი სურსათის უვნებლობის სპეციალისტი დაგიკავშირდებათ.",
@@ -118,7 +109,7 @@ const translations = {
     srv_card_5_title: "საკანონმდებლო სიახლეები",
     srv_card_5_desc: "ტექნიკური რეგლამენტების განახლებების მონიტორინგი, ეტიკეტირებისა და კონტაქტური მასალების შესაბამისობის კონტროლი.",
     srv_card_6_title: "დოკუმენტაცია და პერსონალის სწავლება",
-    srv_card_6_desc: "სრული HACCP სახელმძღვანელო, SOP ინსტრუქციები, ყოველდღიური ჟურნალები და გუნდის პრაქტიკული ტრენინგი.",
+    srv_card_6_desc: "ბლოკ-სქემები, საფრთხეების ანალიზი, PRP/SOP პროგრამები, საოპერაციო ჟურნალები და პერსონალის პრაქტიკული ტრენინგი.",
     btn_read_more: "ვრცლად →",
     haccp_page_title: "HACCP სისტემის დანერგვა",
     back_to_services: "← უკან სერვისებზე",
@@ -398,7 +389,6 @@ const translations = {
     nav_services: "Услуги",
     nav_samples: "Образец",
     nav_industries: "Сферы бизнеса",
-    nav_faq: "Вопросы",
     hero_badge: "✓ Сертифицированная экспертиза: сертификат USDA 2024 года по подготовке менторов HACCP.",
     hero_title: "Пищевая безопасность — основа успеха вашего бизнеса",
     hero_desc: "Консультационно-информационная группа по пищевой безопасности и системам HACCP",
@@ -458,14 +448,6 @@ const translations = {
     tab_3_li2: "Мойка и дезинфекция рабочих поверхностей и инвентаря",
     tab_3_li3: "Управление аллергенами и защита от перекрестного загрязнения",
     tab_3_li4: "Вывоз отходов и контроль качества питьевой воды",
-    faq_eyebrow: "Частые вопросы",
-    faq_title: "Ответы на главные вопросы",
-    faq_q1: "Сколько времени занимает разработка документации HACCP?",
-    faq_a1: "Для стандартных объектов (ресторан, кафе, пекарня, магазин) полный пакет готовится от 10 до 15 рабочих дней.",
-    faq_q2: "Обязателен ли HACCP для небольших кафе и магазинов?",
-    faq_a2: "Да, согласно законодательству Грузии, все бизнес-операторы, работающие с продуктами питания, обязаны внедрить систему на основе принципов HACCP.",
-    faq_q3: "На каком языке сдается документация?",
-    faq_a3: "Полный пакет документов оформляется на грузинском языке по требованиям Национального агентства продовольствия. По запросу дополнительно предоставляем версию на русском или английском языке.",
     contact_eyebrow: "Связаться с нами",
     contact_title: "Получите бесплатную консультацию",
     contact_desc: "Заполните форму, и наш специалист по пищевой безопасности свяжется с вами.",
@@ -497,7 +479,7 @@ const translations = {
     srv_card_5_title: "Изменения в законодательстве",
     srv_card_5_desc: "Мониторинг обновлений технических регламентов, контроль соответствия маркировки и контактирующих с пищей материалов.",
     srv_card_6_title: "Документация и обучение персонала",
-    srv_card_6_desc: "Полное руководство HACCP, инструкции SOP, ежедневные журналы и практические тренинги для команды.",
+    srv_card_6_desc: "Блок-схемы, анализ опасностей, программы PRP/SOP, операционные журналы и практическое обучение персонала.",
     btn_read_more: "Подробнее →",
     haccp_page_title: "Внедрение системы HACCP",
     back_to_services: "← Назад к услугам",
@@ -802,7 +784,6 @@ const translations = {
     nav_services: "Services",
     nav_samples: "Sample",
     nav_industries: "Industries",
-    nav_faq: "FAQ",
     hero_badge: "✓ Certified Expertise: 2024 USDA HACCP Mentor Training Certificate.",
     hero_title: "Food Safety — The Foundation of Your Business Success",
     hero_desc: "Food safety and HACCP systems consulting and information service group",
@@ -862,14 +843,6 @@ const translations = {
     tab_3_li2: "Washing and disinfection of work surfaces and equipment",
     tab_3_li3: "Allergen management and cross-contamination prevention",
     tab_3_li4: "Waste disposal and drinking water quality control",
-    faq_eyebrow: "Frequently Asked Questions",
-    faq_title: "Answers to Key Questions",
-    faq_q1: "How long does it take to prepare HACCP documentation?",
-    faq_a1: "For standard venues (restaurants, cafes, bakeries, shops), the complete package is prepared within 10 to 15 business days.",
-    faq_q2: "Is HACCP mandatory for small cafes and grocery shops?",
-    faq_a2: "Yes, under Georgian law, all food business operators involved in food production or retail are required to implement a HACCP-based system.",
-    faq_q3: "Is the documentation delivered in Georgian?",
-    faq_a3: "Yes, the full documentation is prepared in Georgian in compliance with National Food Agency requirements. Russian or English versions can also be provided upon request.",
     contact_eyebrow: "Contact Us",
     contact_title: "Get a Free Consultation",
     contact_desc: "Fill out the form and our food safety specialist will contact you.",
@@ -901,7 +874,7 @@ const translations = {
     srv_card_5_title: "Regulatory Updates",
     srv_card_5_desc: "Tracking updates in technical regulations and verifying compliance of food labeling and food-contact materials.",
     srv_card_6_title: "Documentation & Staff Training",
-    srv_card_6_desc: "Complete HACCP manual, SOP procedures, daily monitoring logs, and hands-on staff training.",
+    srv_card_6_desc: "Process flowcharts, hazard analysis, PRP/SOP programs, operational logs, and practical staff training.",
     btn_read_more: "Learn more →",
     haccp_page_title: "HACCP System Implementation",
     back_to_services: "← Back to services",
@@ -1317,18 +1290,6 @@ tabButtons.forEach((btn) => {
 
     btn.classList.add("active");
     document.getElementById(targetId).classList.add("active");
-  });
-});
-
-// 4. FAQ Accordion
-const accordionItems = document.querySelectorAll(".accordion-item");
-
-accordionItems.forEach((item) => {
-  const header = item.querySelector(".accordion-header");
-  header.addEventListener("click", () => {
-    const isOpen = item.classList.contains("open");
-    accordionItems.forEach((i) => i.classList.remove("open"));
-    if (!isOpen) item.classList.add("open");
   });
 });
 
