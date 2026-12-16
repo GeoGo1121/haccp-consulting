@@ -1068,9 +1068,10 @@ accordionItems.forEach((item) => {
   });
 });
 
-// 5. Quote Request Form Submission (FormSubmit)
+// 5. Quote Request Form Submission (Web3Forms)
 const quoteForm = document.getElementById("quoteForm");
 const formStatus = document.getElementById("formStatus");
+const WEB3FORMS_ACCESS_KEY = "65e0512e-f71f-4f52-8d56-1b3140d788f0";
 
 if (quoteForm && formStatus) {
   quoteForm.addEventListener("submit", async (e) => {
@@ -1097,35 +1098,32 @@ if (quoteForm && formStatus) {
     formStatus.textContent = dict.form_sending || "იგზავნება...";
 
     const formData = new FormData(quoteForm);
+    formData.append("access_key", WEB3FORMS_ACCESS_KEY);
     formData.append(
-      "_subject",
+      "subject",
       `ახალი განაცხადი — თეზა HACCP | ${businessType} — ${clientName}`
     );
-    formData.append("_replyto", clientEmail);
-    formData.append("_template", "table");
-    formData.append("_captcha", "false");
+    formData.append("from_name", clientName);
+    formData.append("replyto", clientEmail);
 
     try {
-      const response = await fetch("https://formsubmit.co/ajax/info@tezahaccp.ge", {
+      const response = await fetch("https://api.web3forms.com/submit", {
         method: "POST",
-        headers: {
-          Accept: "application/json"
-        },
         body: formData
       });
       const result = await response.json();
 
-      if (response.ok && (result.success === true || result.success === "true")) {
+      if (result.success) {
         formStatus.classList.remove("is-error");
         formStatus.textContent = dict.form_success;
         quoteForm.reset();
       } else {
         formStatus.classList.add("is-error");
-        formStatus.textContent = dict.form_error || "გაგზავნისას მოხდა შეცდომა.";
+        formStatus.textContent = "გაგზავნისას მოხდა შეცდომა, სცადეთ თავიდან.";
       }
     } catch (error) {
       formStatus.classList.add("is-error");
-      formStatus.textContent = dict.form_error || "კავშირის შეცდომა, სცადეთ თავიდან.";
+      formStatus.textContent = "კავშირის შეცდომა, სცადეთ თავიდან.";
     } finally {
       if (submitBtn) submitBtn.disabled = false;
     }
