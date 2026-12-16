@@ -1068,10 +1068,9 @@ accordionItems.forEach((item) => {
   });
 });
 
-// 5. Quote Request Form Submission (Web3Forms)
+// 5. Quote Request Form Submission (FormSubmit)
 const quoteForm = document.getElementById("quoteForm");
 const formStatus = document.getElementById("formStatus");
-const WEB3FORMS_ACCESS_KEY = "2b7d5471-d304-4922-a1f5-b04c47926473";
 
 if (quoteForm && formStatus) {
   quoteForm.addEventListener("submit", async (e) => {
@@ -1084,7 +1083,6 @@ if (quoteForm && formStatus) {
     const clientName = document.getElementById("clientName")?.value.trim() || "";
     const clientEmail = document.getElementById("clientEmail")?.value.trim() || "";
     const clientPhone = document.getElementById("clientPhone")?.value.trim() || "";
-    const clientMessage = document.getElementById("clientMessage")?.value.trim() || "";
 
     if (!businessType || !clientName || !clientEmail || !clientPhone) {
       formStatus.classList.add("is-error");
@@ -1099,22 +1097,25 @@ if (quoteForm && formStatus) {
     formStatus.textContent = dict.form_sending || "იგზავნება...";
 
     const formData = new FormData(quoteForm);
-    formData.append("access_key", WEB3FORMS_ACCESS_KEY);
     formData.append(
-      "subject",
+      "_subject",
       `ახალი განაცხადი — თეზა HACCP | ${businessType} — ${clientName}`
     );
-    formData.append("from_name", clientName);
-    formData.append("replyto", clientEmail);
+    formData.append("_replyto", clientEmail);
+    formData.append("_template", "table");
+    formData.append("_captcha", "false");
 
     try {
-      const response = await fetch("https://api.web3forms.com/submit", {
+      const response = await fetch("https://formsubmit.co/ajax/info@tezahaccp.ge", {
         method: "POST",
+        headers: {
+          Accept: "application/json"
+        },
         body: formData
       });
       const result = await response.json();
 
-      if (result.success) {
+      if (response.ok && (result.success === true || result.success === "true")) {
         formStatus.classList.remove("is-error");
         formStatus.textContent = dict.form_success;
         quoteForm.reset();
