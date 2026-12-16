@@ -1,0 +1,627 @@
+<!doctype html>
+<html lang="ka">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title data-i18n="doc_page_title">
+      დოკუმენტაცია და პერსონალის სწავლება — თეზა HACCP
+    </title>
+    <meta
+      name="description"
+      content="HACCP დოკუმენტაციის სტრუქტურა, ტექნოლოგიური ბლოკ-სქემა, საფრთხეების ანალიზი, PRP/SOP ჩამონათვალი და პერსონალის ტრენინგის პროგრამა."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://tezahaccp.ge/documentation.html" />
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="თეზა HACCP" />
+    <meta
+      property="og:title"
+      content="დოკუმენტაცია და პერსონალის სწავლება — თეზა HACCP"
+    />
+    <meta
+      property="og:description"
+      content="როგორ გამოიყურება HACCP დოკუმენტაციის პაკეტი და პერსონალის პრაქტიკული სწავლება."
+    />
+    <meta property="og:url" content="https://tezahaccp.ge/documentation.html" />
+    <meta property="og:image" content="https://tezahaccp.ge/logo-icon.svg" />
+    <link rel="icon" type="image/svg+xml" href="logo-icon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <span data-i18n="top_bar"
+          >✓ სურსათის ეროვნული სააგენტოს სტანდარტებით</span
+        >
+      </div>
+    </div>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="index.html" class="logo">
+          <span class="logo-icon">
+            <img
+              src="logo-icon.svg"
+              alt="Teza HACCP Logo"
+              width="54"
+              height="36"
+            />
+          </span>
+          <div class="logo-text">
+            <strong data-i18n="brand_name">თეზა HACCP</strong>
+            <small data-i18n="brand_sub">სურსათის უვნებლობა</small>
+          </div>
+        </a>
+
+        <nav class="main-nav" id="mainNav">
+          <a href="index.html#about" data-i18n="nav_about">ჩვენს შესახებ</a>
+          <a href="index.html#services" data-i18n="nav_services">სერვისები</a>
+          <a href="index.html#industries" data-i18n="nav_industries"
+            >ინდუსტრიები</a
+          >
+          <a href="index.html#samples" data-i18n="nav_samples">ნიმუში</a>
+          <a href="index.html#faq" data-i18n="nav_faq">კითხვები</a>
+        </nav>
+
+        <div class="header-actions">
+          <div class="lang-switcher-wrap" id="langSwitcherWrap">
+            <div
+              class="lang-inline"
+              role="group"
+              aria-label="Language selector"
+            >
+              <button type="button" class="lang-btn active" data-lang="ka">
+                ქარ
+              </button>
+              <span class="lang-divider">/</span>
+              <button type="button" class="lang-btn" data-lang="ru">РУС</button>
+              <span class="lang-divider">/</span>
+              <button type="button" class="lang-btn" data-lang="en">ENG</button>
+            </div>
+
+            <div class="lang-dropdown">
+              <button
+                type="button"
+                class="lang-trigger"
+                id="langTrigger"
+                aria-expanded="false"
+                aria-haspopup="menu"
+                aria-label="Select language"
+              >
+                <span id="langCurrentLabel">ქარ</span>
+                <span class="lang-caret" aria-hidden="true">▾</span>
+              </button>
+              <div class="lang-menu" id="langMenu" role="menu">
+                <button
+                  type="button"
+                  class="lang-option active"
+                  role="menuitemradio"
+                  aria-checked="true"
+                  data-lang="ka"
+                >
+                  ქარ
+                </button>
+                <button
+                  type="button"
+                  class="lang-option"
+                  role="menuitemradio"
+                  aria-checked="false"
+                  data-lang="ru"
+                >
+                  РУС
+                </button>
+                <button
+                  type="button"
+                  class="lang-option"
+                  role="menuitemradio"
+                  aria-checked="false"
+                  data-lang="en"
+                >
+                  ENG
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <span class="phone-dropdown-wrap">
+            <button
+              type="button"
+              class="phone-link phone-trigger"
+              data-phone="+995555637701"
+              aria-expanded="false"
+            >
+              📞 +995 555 63 77 01 ▾
+            </button>
+
+            <div class="phone-menu" role="menu">
+              <a href="tel:+995555637701" data-i18n="phone_call">დარეკვა</a>
+              <button
+                type="button"
+                class="copy-phone-btn"
+                data-phone="+995555637701"
+                data-i18n="phone_copy"
+              >
+                დაკოპირება
+              </button>
+            </div>
+          </span>
+          <button
+            type="button"
+            class="mobile-toggle"
+            id="mobileToggle"
+            aria-label="Toggle Menu"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="subpage-hero">
+        <div class="container">
+          <a
+            href="index.html#services"
+            class="back-link"
+            data-i18n="back_to_services"
+            >← უკან სერვისებზე</a
+          >
+          <h1 data-i18n="doc_h1">დოკუმენტაცია და პერსონალის სწავლება</h1>
+          <p data-i18n="doc_hero_desc">
+            გაეცანით, როგორ გამოიყურება ჩვენ მიერ მომზადებული HACCP
+            დოკუმენტაციის სტრუქტურა, წინაპირობის პროგრამების (PRP) და SOP-ების
+            პაკეტი და პერსონალის პრაქტიკული ტრენინგის მოდულები.
+          </p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <!-- 1. ბლოკ-სქემა -->
+          <div class="subpage-block" style="margin-top: 0">
+            <h2 class="subpage-block-title" data-i18n="doc_flow_title">
+              ტექნოლოგიური ბლოკ-სქემის ნიმუში (თერმულად დამუშავებული კერძი)
+            </h2>
+            <div class="flow-chart">
+              <div class="flow-step">
+                <strong data-i18n="doc_flow_1_t">1. ნედლეულის მიღება</strong>
+                <span data-i18n="doc_flow_1_d"
+                  >ტემპერატურისა და ვადების შემოწმება</span
+                >
+              </div>
+              <div class="flow-arrow" aria-hidden="true">↓</div>
+              <div class="flow-step">
+                <strong data-i18n="doc_flow_2_t"
+                  >2. შენახვა სასაქონლო მეზობლობის დაცვით</strong
+                >
+                <span data-i18n="doc_flow_2_d"
+                  >მაცივარი: 0°C – +4°C / საყინულე: ≤ -18°C</span
+                >
+              </div>
+              <div class="flow-arrow" aria-hidden="true">↓</div>
+              <div class="flow-step">
+                <strong data-i18n="doc_flow_3_t">3. პირველადი დამუშავება</strong>
+                <span data-i18n="doc_flow_3_d"
+                  >ნედლი და მზა ნაკადების სივრცული ან დროითი გამიჯვნა</span
+                >
+              </div>
+              <div class="flow-arrow" aria-hidden="true">↓</div>
+              <div class="flow-step flow-step--ccp">
+                <strong data-i18n="doc_flow_4_t"
+                  >4. თერმული დამუშავება — CCP 1</strong
+                >
+                <span data-i18n="doc_flow_4_d"
+                  >პროდუქტის შიდა ტემპერატურა ≥ +75°C</span
+                >
+              </div>
+              <div class="flow-arrow" aria-hidden="true">↓</div>
+              <div class="flow-step">
+                <strong data-i18n="doc_flow_5_t"
+                  >5. გაციება / ცხლად შენახვა / გაცემა</strong
+                >
+                <span data-i18n="doc_flow_5_d">ცხლად შენახვა ≥ +63°C</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- 2. საფრთხეების ანალიზი -->
+          <div class="subpage-block">
+            <h2 class="subpage-block-title" data-i18n="doc_ha_title">
+              საფრთხეების ანალიზის ფრაგმენტი (ნიმუში)
+            </h2>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th data-i18n="doc_ha_th1">პროცესის ეტაპი</th>
+                    <th data-i18n="doc_ha_th2">საფრთხის კატეგორია</th>
+                    <th data-i18n="doc_ha_th3">საფრთხის აღწერა</th>
+                    <th data-i18n="doc_ha_th4">კონტროლის ზომა</th>
+                    <th data-i18n="doc_ha_th5">კატეგორია</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td data-i18n="doc_ha_r1_c1">ნედლეულის მიღება</td>
+                    <td data-i18n="doc_ha_r1_c2">ბიოლოგიური / ქიმიური</td>
+                    <td data-i18n="doc_ha_r1_c3">
+                      პათოგენური მიკროფლორის გამრავლება ტემპერატურული რეჟიმის
+                      დარღვევის გამო; არადეკლარირებული ალერგენი
+                    </td>
+                    <td data-i18n="doc_ha_r1_c4">
+                      სატრანსპორტო ტემპერატურის შემოწმება, მომწოდებლის
+                      დოკუმენტაციისა და ეტიკეტის კონტროლი
+                    </td>
+                    <td><span class="table-badge">PRP / OPRP</span></td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="doc_ha_r2_c1">თერმული დამუშავება</td>
+                    <td data-i18n="doc_ha_r2_c2">ბიოლოგიური</td>
+                    <td data-i18n="doc_ha_r2_c3">
+                      პათოგენური მიკროორგანიზმების (Salmonella, Listeria და სხვ.)
+                      გადარჩენა არასაკმარისი ტემპერატურის გამო
+                    </td>
+                    <td data-i18n="doc_ha_r2_c4">
+                      პროდუქტის გულის ტემპერატურის გაზომვა ზონდიანი თერმომეტრით
+                    </td>
+                    <td><span class="table-badge">CCP 1</span></td>
+                  </tr>
+                  <tr>
+                    <td data-i18n="doc_ha_r3_c1">
+                      ცხობა / შეწვა (სახამებლიანი პროდუქტი)
+                    </td>
+                    <td data-i18n="doc_ha_r3_c2">ქიმიური</td>
+                    <td data-i18n="doc_ha_r3_c3">
+                      აკრილამიდის წარმოქმნა მაღალ ტემპერატურაზე გადამეტებული
+                      თერმული დამუშავებისას
+                    </td>
+                    <td data-i18n="doc_ha_r3_c4">
+                      ტემპერატურისა და დროის რეგლამენტირება, ოქროსფერი
+                      შეფერილობის კონტროლი
+                    </td>
+                    <td><span class="table-badge">OPRP</span></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 3. HACCP გეგმა -->
+          <div class="subpage-block">
+            <h2 class="subpage-block-title" data-i18n="doc_plan_title">
+              HACCP გეგმის ფრაგმენტი (ნიმუში)
+            </h2>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>CCP</th>
+                    <th data-i18n="doc_plan_th2">საფრთხე</th>
+                    <th data-i18n="doc_plan_th3">კრიტიკული ზღვარი</th>
+                    <th data-i18n="doc_plan_th4">
+                      მონიტორინგი (რა / როგორ / სად / როდის / ვინ)
+                    </th>
+                    <th data-i18n="doc_plan_th5">მაკორექტირებელი ქმედება</th>
+                    <th data-i18n="doc_plan_th6">ვერიფიკაცია და ჩანაწერი</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>
+                      <span class="table-badge" data-i18n="doc_plan_r1_c1"
+                        >CCP 1: თერმული დამუშავება</span
+                      >
+                    </td>
+                    <td data-i18n="doc_plan_r1_c2">
+                      ბიოლოგიური (პათოგენების გადარჩენა)
+                    </td>
+                    <td data-i18n="doc_plan_r1_c3">
+                      შიდა ტემპერატურა ≥ +75°C (არანაკლებ 2 წთ)
+                    </td>
+                    <td data-i18n="doc_plan_r1_c4">
+                      რა: შიდა t°; როგორ: დაკალიბრებული ზონდიანი თერმომეტრით;
+                      სად: თერმულ ზონაში; როდის: ყოველ პარტიაზე; ვინ: ცვლის
+                      მზარეული / ტექნოლოგი
+                    </td>
+                    <td data-i18n="doc_plan_r1_c5">
+                      თერმული დამუშავების გაგრძელება ზღვრული ტემპერატურის
+                      მიღწევამდე; შეუსაბამო პარტიის იზოლირება
+                    </td>
+                    <td data-i18n="doc_plan_r1_c6">
+                      ჟურნალის ყოველდღიური შემოწმება, თერმომეტრის კალიბრაცია
+                      (ჟურნალი №4)
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 4. საოპერაციო ჟურნალი -->
+          <div class="subpage-block">
+            <h2 class="subpage-block-title" data-i18n="doc_log_title">
+              საოპერაციო ჟურნალის ფრაგმენტი (მაცივრების ტემპერატურის კონტროლი)
+            </h2>
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th data-i18n="doc_log_th1">თარიღი</th>
+                    <th data-i18n="doc_log_th2">
+                      მაცივარი №1 (ნედლი ხორცი: 0°C...+4°C) — დილა / საღამო
+                    </th>
+                    <th data-i18n="doc_log_th3">
+                      მაცივარი №2 (რძის პროდუქტები: +2°C...+6°C) — დილა / საღამო
+                    </th>
+                    <th data-i18n="doc_log_th4">
+                      საყინულე №1 (≤ -18°C) — დილა / საღამო
+                    </th>
+                    <th data-i18n="doc_log_th5">გადახრა და მიღებული ზომა</th>
+                    <th data-i18n="doc_log_th6">პასუხისმგებელი პირი</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td>16.12.2026</td>
+                    <td>+2.5°C / +3.0°C</td>
+                    <td>+4.0°C / +4.2°C</td>
+                    <td>-19.5°C / -19.0°C</td>
+                    <td data-i18n="doc_log_r1_c5">გადახრა არ დაფიქსირებულა</td>
+                    <td data-i18n="doc_log_r1_c6">ხელმოწერა</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <!-- 5. PRP და SOP ჩამონათვალი -->
+          <div class="subpage-block">
+            <h2 class="subpage-block-title" data-i18n="doc_prpsop_title">
+              წინაპირობის პროგრამები (PRP) და საოპერაციო პროცედურები (SOP)
+            </h2>
+            <div class="about-grid">
+              <article class="about-card">
+                <h3 data-i18n="doc_prp_h">წინაპირობის პროგრამები (PRP)</h3>
+                <ul class="doc-list">
+                  <li data-i18n="doc_prp_1">
+                    <strong>PRP-01:</strong> შენობა-ნაგებობების, საწარმოო
+                    სივრცეებისა და ინფრასტრუქტურის მოწყობისა და მოვლის პროგრამა
+                  </li>
+                  <li data-i18n="doc_prp_2">
+                    <strong>PRP-02:</strong> წყალმომარაგების, ყინულისა და
+                    ორთქლის უვნებლობის კონტროლის პროგრამა
+                  </li>
+                  <li data-i18n="doc_prp_3">
+                    <strong>PRP-03:</strong> დასუფთავების, რეცხვისა და
+                    დეზინფექციის პროგრამა (სანიტარიული გეგმა)
+                  </li>
+                  <li data-i18n="doc_prp_4">
+                    <strong>PRP-04:</strong> პერსონალის პირადი ჰიგიენისა და
+                    ჯანმრთელობის მდგომარეობის კონტროლის პროგრამა
+                  </li>
+                  <li data-i18n="doc_prp_5">
+                    <strong>PRP-05:</strong> მავნებლების კონტროლის
+                    (დერატიზაცია, დეზინსექცია) პროგრამა
+                  </li>
+                  <li data-i18n="doc_prp_6">
+                    <strong>PRP-06:</strong> ნარჩენების მართვისა და გატანის
+                    პროგრამა
+                  </li>
+                  <li data-i18n="doc_prp_7">
+                    <strong>PRP-07:</strong> ნედლეულის მიღების, სასაქონლო
+                    მეზობლობის, შენახვისა და ტრანსპორტირების პროგრამა
+                  </li>
+                  <li data-i18n="doc_prp_8">
+                    <strong>PRP-08:</strong> მოწყობილობებისა და საზომი
+                    ხელსაწყოების (თერმომეტრების, სასწორების) ტექნიკური
+                    მომსახურებისა და კალიბრაციის პროგრამა
+                  </li>
+                  <li data-i18n="doc_prp_9">
+                    <strong>PRP-09:</strong> ალერგენების მართვისა და ჯვარედინი
+                    დაბინძურების პრევენციის პროგრამა
+                  </li>
+                  <li data-i18n="doc_prp_10">
+                    <strong>PRP-10:</strong> მიკვლევადობისა და ბაზრიდან
+                    პროდუქტის გამოთხოვის პროგრამა
+                  </li>
+                </ul>
+              </article>
+
+              <article class="about-card">
+                <h3 data-i18n="doc_sop_h">
+                  სტანდარტული საოპერაციო პროცედურები (SOP)
+                </h3>
+                <ul class="doc-list">
+                  <li data-i18n="doc_sop_1">
+                    <strong>SOP-01:</strong> ნედლეულისა და შესაფუთი მასალების
+                    მიღებისა და შემოწმების პროცედურა
+                  </li>
+                  <li data-i18n="doc_sop_2">
+                    <strong>SOP-02:</strong> ნედლი და მზა პროდუქციის ნაკადების
+                    სივრცული და დროითი გამიჯვნის პროტოკოლი
+                  </li>
+                  <li data-i18n="doc_sop_3">
+                    <strong>SOP-03:</strong> გაყინული ნედლეულის გალღობის
+                    (დეფროსტაციის) პროცედურა
+                  </li>
+                  <li data-i18n="doc_sop_4">
+                    <strong>SOP-04:</strong> თერმული დამუშავების, სწრაფი
+                    გაციებისა და ცხლად შენახვის პროცედურა
+                  </li>
+                  <li data-i18n="doc_sop_5">
+                    <strong>SOP-05:</strong> სამზარეულოსა და საწარმოო ინვენტარის
+                    ფერადი კოდირების (დაფები, დანები, საწმენდი ინვენტარი)
+                    ინსტრუქცია
+                  </li>
+                  <li data-i18n="doc_sop_6">
+                    <strong>SOP-06:</strong> ხელების დაბანისა და სანიტარიული
+                    დამუშავების სამუშაო ინსტრუქცია
+                  </li>
+                  <li data-i18n="doc_sop_7">
+                    <strong>SOP-07:</strong> სარეცხი და სადეზინფექციო ხსნარების
+                    მომზადებისა და უსაფრთხო შენახვის ინსტრუქცია
+                  </li>
+                  <li data-i18n="doc_sop_8">
+                    <strong>SOP-08:</strong> მინისა და მყიფე პლასტმასის
+                    კონტროლის ინსტრუქცია
+                  </li>
+                  <li data-i18n="doc_sop_9">
+                    <strong>SOP-09:</strong> შეუსაბამო პროდუქტის
+                    იდენტიფიცირების, იზოლირებისა და განკარგვის პროცედურა
+                  </li>
+                  <li data-i18n="doc_sop_10">
+                    <strong>SOP-10:</strong> შიდა აუდიტის, ვერიფიკაციისა და
+                    ვალიდაციის ჩატარების პროცედურა
+                  </li>
+                </ul>
+              </article>
+            </div>
+          </div>
+
+          <!-- 6. პერსონალის ტრენინგი -->
+          <div class="subpage-block">
+            <h2 class="subpage-block-title" data-i18n="doc_tr_title">
+              პერსონალის პრაქტიკული სწავლება ჰიგიენასა და HACCP-ის სისტემაში
+            </h2>
+            <p class="doc-lead" data-i18n="doc_tr_intro">
+              სურსათის უვნებლობის საუკეთესო დოკუმენტაციაც კი ვერ იმუშავებს, თუ
+              თანამშრომლებმა არ იციან თავიანთი ყოველდღიური მოვალეობები. ჩვენ
+              ვატარებთ პრაქტიკულ, ობიექტის სპეციფიკაზე მორგებულ ტრენინგებს
+              როგორც HoReCa-ს პერსონალისთვის, ისე საწარმოების, სპეციალიზებული
+              მარკეტებისა და საწყობების თანამშრომლებისთვის.
+            </p>
+
+            <div class="about-grid">
+              <article class="about-card">
+                <h3 data-i18n="doc_tr_m1_t">
+                  1. სურსათის უვნებლობის საფუძვლები და საფრთხეები
+                </h3>
+                <p data-i18n="doc_tr_m1_d">
+                  ბიოლოგიური, ქიმიური (მათ შორის ალერგენები და აკრილამიდი) და
+                  ფიზიკური საფრთხეების პრევენცია ყოველდღიურ მუშაობაში.
+                </p>
+              </article>
+
+              <article class="about-card">
+                <h3 data-i18n="doc_tr_m2_t">
+                  2. პირადი ჰიგიენა და სანიტარიული წესები
+                </h3>
+                <p data-i18n="doc_tr_m2_d">
+                  სანიტარიული ტანსაცმლის, ხელების დამუშავების, ჯანმრთელობის
+                  კონტროლისა და სამუშაო ადგილის სისუფთავის მოთხოვნები.
+                </p>
+              </article>
+
+              <article class="about-card">
+                <h3 data-i18n="doc_tr_m3_t">
+                  3. ნაკადების გამიჯვნა და ტემპერატურული რეჟიმები
+                </h3>
+                <p data-i18n="doc_tr_m3_d">
+                  ნედლეულის მიღება, სასაქონლო მეზობლობა, დეფროსტაცია, თერმული
+                  დამუშავება და შენახვის ვადების კონტროლი.
+                </p>
+              </article>
+
+              <article class="about-card">
+                <h3 data-i18n="doc_tr_m4_t">
+                  4. HACCP-ის პრინციპები და ჟურნალების წარმოება
+                </h3>
+                <p data-i18n="doc_tr_m4_d">
+                  კრიტიკული საკონტროლო წერტილების (CCP) მონიტორინგი, გადახრის
+                  დროს მოქმედების წესი და საოპერაციო ჟურნალების სწორად შევსება.
+                </p>
+              </article>
+            </div>
+
+            <div class="about-approach" style="margin-top: 24px">
+              <h3 data-i18n="doc_tr_m5_t">
+                5. მზაობა შემოწმებისთვის და სერტიფიცირება
+              </h3>
+              <p data-i18n="doc_tr_m5_d">
+                პრაქტიკული გარჩევა იმისა, თუ რას ამოწმებს ინსპექტირება და
+                როგორ უნდა წარმოადგინოს პერსონალმა თავისი სამუშაო პროცესი.
+                ტრენინგის გავლის შემდეგ ფორმდება სწავლების ოქმი, ხოლო
+                მონაწილეებს გადაეცემათ შესაბამისი სერტიფიკატები, რაც
+                დოკუმენტურად ადასტურებს პერსონალის კვალიფიკაციასა და
+                გადამზადებას.
+              </p>
+            </div>
+          </div>
+
+          <div class="cta-banner">
+            <div class="cta-banner-text">
+              <h3 data-i18n="doc_cta_title">
+                გჭირდებათ სრული HACCP პაკეტი და პერსონალის გადამზადება?
+              </h3>
+              <p data-i18n="doc_cta_desc">
+                მოვამზადებთ თქვენი ობიექტის სპეციფიკაზე მორგებულ დოკუმენტაციას
+                და ჩავუტარებთ პრაქტიკულ ტრენინგს თქვენს გუნდს.
+              </p>
+            </div>
+            <a
+              href="index.html#contact"
+              class="btn btn-primary"
+              data-i18n="btn_contact_us"
+              >დაგვიკავშირდით →</a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-contacts">
+          <span class="phone-dropdown-wrap">
+            <button
+              type="button"
+              class="phone-link phone-trigger"
+              data-phone="+995555637701"
+              aria-expanded="false"
+            >
+              📞 +995 555 63 77 01 ▾
+            </button>
+
+            <div class="phone-menu" role="menu">
+              <a href="tel:+995555637701" data-i18n="phone_call">დარეკვა</a>
+              <button
+                type="button"
+                class="copy-phone-btn"
+                data-phone="+995555637701"
+                data-i18n="phone_copy"
+              >
+                დაკოპირება
+              </button>
+            </div>
+          </span>
+          <a href="mailto:info@tezahaccp.ge" class="footer-link"
+            >✉️ info@tezahaccp.ge</a
+          >
+          <a
+            href="https://maps.app.goo.gl/2ACKCvF8bZUZnSS99"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="footer-link"
+            data-i18n="contact_loc"
+          >
+            📍 ვაჟა ფშაველას 98, ქ. ბათუმი
+          </a>
+        </div>
+        <p class="footer-copy">
+          © 2026 თეზა HACCP.
+          <span data-i18n="footer_rights">ყველა უფლება დაცულია.</span>
+        </p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
