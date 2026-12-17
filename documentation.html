@@ -56,6 +56,7 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main-content">მთავარკონტენტზე გადასვლა</a>
     <div class="top-bar">
       <div class="container top-bar-inner">
         <span data-i18n="top_bar"
@@ -66,7 +67,11 @@
 
     <header class="site-header">
       <div class="container header-inner">
-        <a href="index.html" class="logo">
+        <a
+          href="index.html"
+          class="logo"
+          aria-label="თეზა HACCP - მთავარი გვერდი"
+        >
           <span class="logo-icon">
             <img
               src="logo-icon.svg"
@@ -85,10 +90,8 @@
           <a href="./index.html" data-i18n="nav_main">მთავარი</a>
           <a href="index.html#about" data-i18n="nav_about">ჩვენს შესახებ</a>
           <a href="index.html#services" data-i18n="nav_services">სერვისები</a>
-          <a href="index.html#industries" data-i18n="nav_industries"
-            >ინდუსტრიები</a
-          >
           <a href="./documentation.html" data-i18n="nav_samples">ნიმუში</a>
+          <a href="#contact" data-i18n="nav_contact">კონტაქტი</a>
         </nav>
 
         <div class="header-actions">
@@ -178,6 +181,8 @@
             class="mobile-toggle"
             id="mobileToggle"
             aria-label="Toggle Menu"
+            aria-expanded="false"
+            aria-controls="mainNav"
           >
             <span></span>
             <span></span>
@@ -187,7 +192,7 @@
       </div>
     </header>
 
-    <main>
+    <main id="main-content">
       <section class="subpage-hero">
         <div class="container">
           <a
@@ -265,53 +270,78 @@
               <table class="data-table">
                 <thead>
                   <tr>
-                    <th data-i18n="doc_ha_th1">პროცესის ეტაპი</th>
-                    <th data-i18n="doc_ha_th2">საფრთხის კატეგორია</th>
-                    <th data-i18n="doc_ha_th3">საფრთხის აღწერა</th>
-                    <th data-i18n="doc_ha_th4">კონტროლის ზომა</th>
-                    <th data-i18n="doc_ha_th5">კატეგორია</th>
+                    <th data-i18n="doc_ha_th1">პროცესი</th>
+                    <th data-i18n="doc_ha_th2">პოტენციური საფრთხე</th>
+                    <th data-i18n="doc_ha_th3">დაბინძურების წყარო</th>
+                    <th data-i18n="doc_ha_th4">
+                      პრევენციისა და კონტროლის ზომა
+                    </th>
+                    <th data-i18n="doc_ha_th5">ალბათობა</th>
+                    <th data-i18n="doc_ha_th6">სიმწვავე</th>
+                    <th data-i18n="doc_ha_th7">რისკი</th>
+                    <th data-i18n="doc_ha_th8">მნიშვნელოვნების დასაბუთება</th>
+                    <th data-i18n="doc_ha_th9">
+                      CCP / OPRP / PRP გადაწყვეტილება
+                    </th>
                   </tr>
                 </thead>
                 <tbody>
                   <tr>
-                    <td data-i18n="doc_ha_r1_c1">ნედლეულის მიღება</td>
-                    <td data-i18n="doc_ha_r1_c2">ბიოლოგიური / ქიმიური</td>
+                    <td data-i18n="doc_ha_r1_c1">ეტაპი 01</td>
+                    <td data-i18n="doc_ha_r1_c2">
+                      ბიოლოგიური: Salmonella, L. monocytogenes და სხვა
+                      პათოგენების შეტანა
+                    </td>
                     <td data-i18n="doc_ha_r1_c3">
-                      პათოგენური მიკროფლორის გამრავლება ტემპერატურული რეჟიმის
-                      დარღვევის გამო; არადეკლარირებული ალერგენი
+                      დაჭერა, დამუშავება, მომწოდებელი, გალღობილი თევზის პარტია
                     </td>
                     <td data-i18n="doc_ha_r1_c4">
-                      სატრანსპორტო ტემპერატურის შემოწმება, მომწოდებლის
-                      დოკუმენტაციისა და ეტიკეტის კონტროლი
+                      დამტკიცებული მომწოდებელი, სატრანსპორტო და პროდუქტის
+                      ტემპერატურა, შეფუთვა, პარტიის საბუთები და რისკზე
+                      დაფუძნებული კვლევა; საეჭვო პარტიის უარყოფა.
                     </td>
-                    <td><span class="table-badge">PRP / OPRP</span></td>
+                    <td>3</td>
+                    <td>4</td>
+                    <td><strong>12</strong></td>
+                    <td data-i18n="doc_ha_r1_c8">
+                      მნიშვნელოვანი: შემდგომი შრობა არ არის ვალიდირებული
+                      გამანადგურებელი ეტაპი.
+                    </td>
+                    <td>
+                      <span class="table-badge" data-i18n="doc_ha_r1_c9">
+                        OPRP-1 — მიღება; შემდგომ CCP-2/3-ის ბარიერები ცალკე
+                        დასადასტურებელია.
+                      </span>
+                    </td>
                   </tr>
                   <tr>
-                    <td data-i18n="doc_ha_r2_c1">თერმული დამუშავება</td>
-                    <td data-i18n="doc_ha_r2_c2">ბიოლოგიური</td>
+                    <td data-i18n="doc_ha_r2_c1">ეტაპი 01</td>
+                    <td data-i18n="doc_ha_r2_c2">
+                      ქიმიური: ვერცხლისწყალი, ტყვია, კადმიუმი, დარიშხანი;
+                      PCB/დიოქსინები, PFAS, პესტიციდები და რადიონუკლიდები
+                    </td>
                     <td data-i18n="doc_ha_r2_c3">
-                      პათოგენური მიკროორგანიზმების (Salmonella, Listeria და
-                      სხვ.) გადარჩენა არასაკმარისი ტემპერატურის გამო
+                      წყალსატევი, საკვები ჯაჭვი, სახეობა/წარმოშობა
                     </td>
                     <td data-i18n="doc_ha_r2_c4">
-                      პროდუქტის გულის ტემპერატურის გაზომვა ზონდიანი თერმომეტრით
+                      მომწოდებლისა და წყალსატევის რისკის შეფასება; კვლევის გეგმა
+                      №127 და №301/ნ-ის შესაბამისი სფეროებით; გაშრობის
+                      კონცენტრაციის კოეფიციენტის დასაბუთება.
                     </td>
-                    <td><span class="table-badge">CCP 1</span></td>
-                  </tr>
-                  <tr>
-                    <td data-i18n="doc_ha_r3_c1">
-                      ცხობა / შეწვა (სახამებლიანი პროდუქტი)
+                    <td>2</td>
+                    <td>5</td>
+                    <td><strong>10</strong></td>
+                    <td data-i18n="doc_ha_r2_c8">
+                      მნიშვნელოვანი: ქარიყლაპიაში მერკურის დაგროვება
+                      განსაკუთრებით საყურადღებოა; შრობა დამაბინძურებლებს არ
+                      სპობს.
                     </td>
-                    <td data-i18n="doc_ha_r3_c2">ქიმიური</td>
-                    <td data-i18n="doc_ha_r3_c3">
-                      აკრილამიდის წარმოქმნა მაღალ ტემპერატურაზე გადამეტებული
-                      თერმული დამუშავებისას
+                    <td>
+                      <span class="table-badge" data-i18n="doc_ha_r2_c9">
+                        OPRP-2 — შესყიდვის სპეციფიკაცია და შესაბამისობის
+                        მტკიცებულება.
+                      </span>
                     </td>
-                    <td data-i18n="doc_ha_r3_c4">
-                      ტემპერატურისა და დროის რეგლამენტირება, ოქროსფერი
-                      შეფერილობის კონტროლი
-                    </td>
-                    <td><span class="table-badge">OPRP</span></td>
                   </tr>
                 </tbody>
               </table>

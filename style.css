@@ -25,6 +25,23 @@ html {
   scroll-behavior: smooth;
 }
 
+.skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 1000;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: var(--primary);
+  color: #FFFFFF;
+  transform: translateY(-150%);
+  transition: transform 0.2s ease;
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+}
+
 body {
   font-family: 'Noto Sans Georgian', 'Noto Sans', sans-serif;
   color: var(--text-dark);
@@ -816,6 +833,11 @@ body {
   box-shadow: 0 0 0 3px rgba(13, 148, 136, 0.14);
 }
 
+:focus-visible {
+  outline: 3px solid rgba(13, 148, 136, 0.55);
+  outline-offset: 3px;
+}
+
 .form-status {
   margin-top: 12px;
   font-size: 14px;
@@ -1245,6 +1267,20 @@ body {
     gap: 36px;
   }
 
+  .contact-details {
+    justify-items: center;
+  }
+
+  .contact-info {
+    align-items: center;
+    text-align: center;
+  }
+
+  .contact-map {
+    align-self: stretch;
+    width: 100%;
+  }
+
   .cards-grid,
   .steps-grid {
     grid-template-columns: repeat(2, 1fr);
@@ -1378,5 +1414,20 @@ body {
 
   .quote-form {
     padding: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
   }
 }

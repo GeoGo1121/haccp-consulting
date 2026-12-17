@@ -34,7 +34,7 @@
         "name": "თეზა HACCP",
         "alternateName": "TEZA HACCP",
         "url": "https://tezahaccp.ge/",
-        "logo": "https://tezahaccp.ge/logo-icon-favicons/android-chrome-512x512.png"",
+        "logo": "https://tezahaccp.ge/logo-icon-favicons/android-chrome-512x512.png",
         "telephone": "+995555637701",
         "email": "info@tezahaccp.ge",
         "address": {
@@ -86,6 +86,8 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main-content">მთავარ კონტენტზე გადასვლა</a>
+
     <!-- Top Announcement Bar -->
     <div class="top-bar">
       <div class="container top-bar-inner">
@@ -98,7 +100,7 @@
     <!-- Sticky Header & Navigation -->
     <header class="site-header">
       <div class="container header-inner">
-        <a href="#" class="logo">
+        <a href="./" class="logo" aria-label="თეზა HACCP - მთავარი გვერდი">
           <span class="logo-icon">
             <img
               src="logo-icon.svg"
@@ -114,11 +116,11 @@
         </a>
 
         <nav class="main-nav" id="mainNav">
-          <a href="#" data-i18n="nav_main">მთავარი</a>
+          <a href="./" data-i18n="nav_main">მთავარი</a>
           <a href="#about" data-i18n="nav_about">ჩვენს შესახებ</a>
           <a href="#services" data-i18n="nav_services">სერვისები</a>
-          <a href="#industries" data-i18n="nav_industries">სფეროები</a>
           <a href="./documentation.html" data-i18n="nav_samples">ნიმუში</a>
+          <a href="#contact" data-i18n="nav_contact">კონტაქტი</a>
         </nav>
 
         <div class="header-actions">
@@ -208,6 +210,8 @@
             class="mobile-toggle"
             id="mobileToggle"
             aria-label="Toggle Menu"
+            aria-expanded="false"
+            aria-controls="mainNav"
           >
             <span></span>
             <span></span>
@@ -217,7 +221,7 @@
       </div>
     </header>
 
-    <main>
+    <main id="main-content">
       <!-- Hero Section -->
       <section class="hero">
         <div class="container hero-grid">
@@ -533,11 +537,40 @@
                   </div>
                 </span>
               </li>
+
+              <li>
+                <span class="phone-dropdown-wrap">
+                  <button
+                    type="button"
+                    class="phone-link phone-trigger"
+                    data-phone="+995558586894"
+                    aria-expanded="false"
+                  >
+                    📞 +995 558 58 68 94 ▾
+                  </button>
+
+                  <div class="phone-menu" role="menu">
+                    <a href="tel:+995558586894" data-i18n="phone_call"
+                      >დარეკვა</a
+                    >
+                    <button
+                      type="button"
+                      class="copy-phone-btn"
+                      data-phone="+995558586894"
+                      data-i18n="phone_copy"
+                    >
+                      დაკოპირება
+                    </button>
+                  </div>
+                </span>
+              </li>
               <li class="email-dropdown-wrap">
                 <button
                   type="button"
                   class="email-link email-trigger"
                   id="emailTrigger"
+                  aria-expanded="false"
+                  aria-controls="emailMenu"
                 >
                   ✉️ info@tezahaccp.ge ▾
                 </button>

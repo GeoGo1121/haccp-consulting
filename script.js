@@ -344,6 +344,28 @@ const translations = {
     doc_tr_m5_d: "პრაქტიკული გარჩევა იმისა, თუ რას ამოწმებს ინსპექტირება და როგორ უნდა წარმოადგინოს პერსონალმა თავისი სამუშაო პროცესი. ტრენინგის გავლის შემდეგ ფორმდება სწავლების ოქმი, ხოლო მონაწილეებს გადაეცემათ შესაბამისი სერტიფიკატები, რაც დოკუმენტურად ადასტურებს პერსონალის კვალიფიკაციასა და გადამზადებას.",
     doc_cta_title: "გჭირდებათ სრული HACCP პაკეტი და პერსონალის გადამზადება?",
     doc_cta_desc: "მოვამზადებთ თქვენი ობიექტის სპეციფიკაზე მორგებულ დოკუმენტაციას და ჩავუტარებთ პრაქტიკულ ტრენინგს თქვენს გუნდს.",
+    doc_ha_title: "საფრთხეების ანალიზის ფრაგმენტი (ნიმუში)",
+    doc_ha_th1: "პროცესი",
+    doc_ha_th2: "პოტენციური საფრთხე",
+    doc_ha_th3: "დაბინძურების წყარო",
+    doc_ha_th4: "პრევენციისა და კონტროლის ზომა",
+    doc_ha_th5: "ალბათობა",
+    doc_ha_th6: "სიმწვავე",
+    doc_ha_th7: "რისკი",
+    doc_ha_th8: "მნიშვნელოვნების დასაბუთება",
+    doc_ha_th9: "CCP / OPRP / PRP გადაწყვეტილება",
+    doc_ha_r1_c1: "ეტაპი 01",
+    doc_ha_r1_c2: "ბიოლოგიური: Salmonella, L. monocytogenes და სხვა პათოგენების შეტანა",
+    doc_ha_r1_c3: "დაჭერა, დამუშავება, მომწოდებელი, გალღობილი თევზის პარტია",
+    doc_ha_r1_c4: "დამტკიცებული მომწოდებელი, სატრანსპორტო და პროდუქტის ტემპერატურა, შეფუთვა, პარტიის საბუთები და რისკზე დაფუძნებული კვლევა; საეჭვო პარტიის უარყოფა.",
+    doc_ha_r1_c8: "მნიშვნელოვანი: შემდგომი შრობა არ არის ვალიდირებული გამანადგურებელი ეტაპი.",
+    doc_ha_r1_c9: "OPRP-1 — მიღება; შემდგომ CCP-2/3-ის ბარიერები ცალკე დასადასტურებელია.",
+    doc_ha_r2_c1: "ეტაპი 01",
+    doc_ha_r2_c2: "ქიმიური: ვერცხლისწყალი, ტყვია, კადმიუმი, დარიშხანი; PCB/დიოქსინები, PFAS, პესტიციდები და რადიონუკლიდები",
+    doc_ha_r2_c3: "წყალსატევი, საკვები ჯაჭვი, სახეობა/წარმოშობა",
+    doc_ha_r2_c4: "მომწოდებლისა და წყალსატევის რისკის შეფასება; კვლევის გეგმა №127 და №301/ნ-ის შესაბამისი სფეროებით; გაშრობის კონცენტრაციის კოეფიციენტის დასაბუთება.",
+    doc_ha_r2_c8: "მნიშვნელოვანი: ქარიყლაპიაში მერკურის დაგროვება განსაკუთრებით საყურადღებოა; შრობა დამაბინძურებლებს არ სპობს.",
+    doc_ha_r2_c9: "OPRP-2 — შესყიდვის სპეციფიკაცია და შესაბამისობის მტკიცებულება.",
   },
   ru: {
     page_title: "ТЕЗА HACCP — Системы пищевой безопасности и документация",
@@ -716,6 +738,28 @@ const translations = {
     doc_tr_m5_d: "Практический разбор того, что проверяет инспекция и как персонал должен демонстрировать рабочий процесс. По итогам оформляется протокол обучения и выдаются сертификаты.",
     doc_cta_title: "Нужен полный пакет HACCP и обучение персонала?",
     doc_cta_desc: "Подготовим документацию под специфику вашего объекта и проведем практический тренинг для вашей команды.",
+    doc_ha_title: "Фрагмент анализа опасностей (образец)",
+    doc_ha_th1: "Процесс",
+    doc_ha_th2: "Потенциальная опасность",
+    doc_ha_th3: "Источник загрязнения",
+    doc_ha_th4: "Мера профилактики и контроля",
+    doc_ha_th5: "Вероятность",
+    doc_ha_th6: "Тяжесть",
+    doc_ha_th7: "Риск",
+    doc_ha_th8: "Обоснование значимости",
+    doc_ha_th9: "Решение CCP / OPRP / PRP",
+    doc_ha_r1_c1: "Этап 01",
+    doc_ha_r1_c2: "Биологическая: занесение Salmonella, L. monocytogenes и других патогенов",
+    doc_ha_r1_c3: "Вылов, обработка, поставщик, партия размороженной рыбы",
+    doc_ha_r1_c4: "Утвержденный поставщик, температура транспорта и продукта, упаковка, документы на партию и риск-ориентированные испытания; отклонение сомнительной партии.",
+    doc_ha_r1_c8: "Значимая: последующая сушка не является валидированным этапом уничтожения.",
+    doc_ha_r1_c9: "OPRP-1 — приемка; последующие барьеры CCP-2/3 требуют отдельного подтверждения.",
+    doc_ha_r2_c1: "Этап 01",
+    doc_ha_r2_c2: "Химическая: ртуть, свинец, кадмий, мышьяк; ПХБ/диоксины, PFAS, пестициды и радионуклиды",
+    doc_ha_r2_c3: "Водоем, пищевая цепь, вид/происхождение",
+    doc_ha_r2_c4: "Оценка риска поставщика и водоема; план испытаний по соответствующим сферам №127 и №301/н; обоснование коэффициента концентрации при сушке.",
+    doc_ha_r2_c8: "Значимая: накопление ртути в щуке требует особого внимания; сушка не устраняет загрязнители.",
+    doc_ha_r2_c9: "OPRP-2 — спецификация закупки и подтверждение соответствия.",
   },
   en: {
     page_title: "TEZA HACCP — Food Safety Systems & Documentation",
@@ -1088,6 +1132,28 @@ const translations = {
     doc_tr_m5_d: "Practical walkthrough of what inspectors check and how staff should present their workflow. Training concludes with an official training protocol and participant certificates.",
     doc_cta_title: "Need a Complete HACCP Package & Staff Training?",
     doc_cta_desc: "We will prepare tailored documentation for your facility and conduct practical training for your team.",
+    doc_ha_title: "Hazard Analysis Excerpt (Sample)",
+    doc_ha_th1: "Process",
+    doc_ha_th2: "Potential Hazard",
+    doc_ha_th3: "Source of Contamination",
+    doc_ha_th4: "Preventive & Control Measure",
+    doc_ha_th5: "Likelihood",
+    doc_ha_th6: "Severity",
+    doc_ha_th7: "Risk",
+    doc_ha_th8: "Justification of Significance",
+    doc_ha_th9: "CCP / OPRP / PRP Decision",
+    doc_ha_r1_c1: "Step 01",
+    doc_ha_r1_c2: "Biological: introduction of Salmonella, L. monocytogenes, and other pathogens",
+    doc_ha_r1_c3: "Catching, processing, supplier, thawed fish batch",
+    doc_ha_r1_c4: "Approved supplier, transport and product temperature, packaging, batch documentation, and risk-based testing; rejection of suspect batches.",
+    doc_ha_r1_c8: "Significant: subsequent drying is not a validated kill step.",
+    doc_ha_r1_c9: "OPRP-1 — receiving; subsequent CCP-2/3 barriers must be validated separately.",
+    doc_ha_r2_c1: "Step 01",
+    doc_ha_r2_c2: "Chemical: mercury, lead, cadmium, arsenic; PCBs/dioxins, PFAS, pesticides, and radionuclides",
+    doc_ha_r2_c3: "Water body, food chain, species/origin",
+    doc_ha_r2_c4: "Supplier and water body risk assessment; testing plan covering applicable scopes under No. 127 and No. 301/n; justification of drying concentration factor.",
+    doc_ha_r2_c8: "Significant: mercury accumulation in pike is of particular concern; drying does not eliminate contaminants.",
+    doc_ha_r2_c9: "OPRP-2 — procurement specification and evidence of compliance.",
   }
 };
 
@@ -1199,12 +1265,36 @@ const mobileToggle = document.getElementById("mobileToggle");
 const mainNav = document.getElementById("mainNav");
 
 if (mobileToggle && mainNav) {
+  const closeMobileNav = () => {
+    mainNav.classList.remove("open");
+    mobileToggle.setAttribute("aria-expanded", "false");
+  };
+
   mobileToggle.addEventListener("click", () => {
-    mainNav.classList.toggle("open");
+    const isOpen = mainNav.classList.toggle("open");
+    mobileToggle.setAttribute("aria-expanded", String(isOpen));
   });
 
   mainNav.querySelectorAll("a").forEach((link) => {
-    link.addEventListener("click", () => mainNav.classList.remove("open"));
+    link.addEventListener("click", closeMobileNav);
+  });
+
+  document.addEventListener("click", (event) => {
+    if (
+      mainNav.classList.contains("open") &&
+      !mainNav.contains(event.target) &&
+      !mobileToggle.contains(event.target)
+    ) {
+      closeMobileNav();
+    }
+  });
+
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape") closeMobileNav();
+  });
+
+  window.addEventListener("resize", () => {
+    if (window.innerWidth > 960) closeMobileNav();
   });
 }
 
@@ -1278,33 +1368,57 @@ const copyEmailBtn = document.getElementById("copyEmailBtn");
 if (emailTrigger && emailMenu) {
   emailTrigger.addEventListener("click", (e) => {
     e.stopPropagation();
-    emailMenu.classList.toggle("open");
+    const isOpen = emailMenu.classList.toggle("open");
+    emailTrigger.setAttribute("aria-expanded", String(isOpen));
   });
 
   document.addEventListener("click", (e) => {
     if (!emailMenu.contains(e.target) && e.target !== emailTrigger) {
       emailMenu.classList.remove("open");
+      emailTrigger.setAttribute("aria-expanded", "false");
     }
   });
 }
 
 if (copyEmailBtn) {
-  copyEmailBtn.addEventListener("click", () => {
+  copyEmailBtn.addEventListener("click", async () => {
     const email = copyEmailBtn.dataset.email;
-    navigator.clipboard.writeText(email).then(() => {
+    try {
+      await copyText(email);
       const currentLang = localStorage.getItem("haccp_lang") || "ka";
       const dict = translations[currentLang] || translations.ka;
       copyEmailBtn.textContent = dict.email_copied;
       setTimeout(() => {
         copyEmailBtn.textContent = dict.email_copy;
         emailMenu.classList.remove("open");
+        if (emailTrigger) emailTrigger.setAttribute("aria-expanded", "false");
       }, 1500);
-    });
+    } catch {
+      window.location.href = `mailto:${email}`;
+    }
   });
 }
 
 // 7. Phone Dropdown & Copy
 const phoneWraps = document.querySelectorAll(".phone-dropdown-wrap");
+
+async function copyText(text) {
+  if (navigator.clipboard && window.isSecureContext) {
+    await navigator.clipboard.writeText(text);
+    return;
+  }
+
+  const textarea = document.createElement("textarea");
+  textarea.value = text;
+  textarea.setAttribute("readonly", "");
+  textarea.style.position = "fixed";
+  textarea.style.opacity = "0";
+  document.body.appendChild(textarea);
+  textarea.select();
+  const copied = document.execCommand("copy");
+  document.body.removeChild(textarea);
+  if (!copied) throw new Error("Copy failed");
+}
 
 function closeAllPhoneMenus(exceptWrap = null) {
   phoneWraps.forEach((wrap) => {
@@ -1333,20 +1447,23 @@ phoneWraps.forEach((wrap) => {
   }
 
   if (copyBtn) {
-    copyBtn.addEventListener("click", (e) => {
+    copyBtn.addEventListener("click", async (e) => {
       e.stopPropagation();
       const phone = copyBtn.dataset.phone || "+995555637701";
       const currentLang = localStorage.getItem("haccp_lang") || "ka";
       const dict = translations[currentLang] || translations.ka;
 
-      navigator.clipboard.writeText(phone).then(() => {
+      try {
+        await copyText(phone);
         copyBtn.textContent = dict.phone_copied;
         setTimeout(() => {
           copyBtn.textContent = dict.phone_copy;
           if (menu) menu.classList.remove("open");
           if (trigger) trigger.setAttribute("aria-expanded", "false");
         }, 1500);
-      });
+      } catch {
+        window.location.href = `tel:${phone}`;
+      }
     });
   }
 });

@@ -56,6 +56,7 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
+    <a class="skip-link" href="#main-content">მთავარკონტენტზე გადასვლა</a>
     <div class="top-bar">
       <div class="container top-bar-inner">
         <span data-i18n="top_bar"
@@ -66,7 +67,11 @@
 
     <header class="site-header">
       <div class="container header-inner">
-        <a href="index.html" class="logo">
+        <a
+          href="index.html"
+          class="logo"
+          aria-label="თეზა HACCP - მთავარი გვერდი"
+        >
           <span class="logo-icon">
             <img
               src="logo-icon.svg"
@@ -85,10 +90,8 @@
           <a href="./index.html" data-i18n="nav_main">მთავარი</a>
           <a href="index.html#about" data-i18n="nav_about">ჩვენს შესახებ</a>
           <a href="index.html#services" data-i18n="nav_services">სერვისები</a>
-          <a href="index.html#industries" data-i18n="nav_industries"
-            >ინდუსტრიები</a
-          >
           <a href="./documentation.html" data-i18n="nav_samples">ნიმუში</a>
+          <a href="#contact" data-i18n="nav_contact">კონტაქტი</a>
         </nav>
 
         <div class="header-actions">
@@ -178,6 +181,8 @@
             class="mobile-toggle"
             id="mobileToggle"
             aria-label="Toggle Menu"
+            aria-expanded="false"
+            aria-controls="mainNav"
           >
             <span></span>
             <span></span>
@@ -187,7 +192,7 @@
       </div>
     </header>
 
-    <main>
+    <main id="main-content">
       <section class="subpage-hero">
         <div class="container">
           <a
