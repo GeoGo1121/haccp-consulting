@@ -366,6 +366,8 @@ const translations = {
     doc_ha_r2_c4: "მომწოდებლისა და წყალსატევის რისკის შეფასება; კვლევის გეგმა №127 და №301/ნ-ის შესაბამისი სფეროებით; გაშრობის კონცენტრაციის კოეფიციენტის დასაბუთება.",
     doc_ha_r2_c8: "მნიშვნელოვანი: ქარიყლაპიაში მერკურის დაგროვება განსაკუთრებით საყურადღებოა; შრობა დამაბინძურებლებს არ სპობს.",
     doc_ha_r2_c9: "OPRP-2 — შესყიდვის სპეციფიკაცია და შესაბამისობის მტკიცებულება.",
+    share_label: "გააზიარეთ ჩვენი გვერდი:",
+    share_copied: "✓ ბმული დაკოპირდა!",
   },
   ru: {
     page_title: "ТЕЗА HACCP — Системы пищевой безопасности и документация",
@@ -760,6 +762,8 @@ const translations = {
     doc_ha_r2_c4: "Оценка риска поставщика и водоема; план испытаний по соответствующим сферам №127 и №301/н; обоснование коэффициента концентрации при сушке.",
     doc_ha_r2_c8: "Значимая: накопление ртути в щуке требует особого внимания; сушка не устраняет загрязнители.",
     doc_ha_r2_c9: "OPRP-2 — спецификация закупки и подтверждение соответствия.",
+    share_label: "Поделиться страницей:",
+    share_copied: "✓ Ссылка скопирована!",
   },
   en: {
     page_title: "TEZA HACCP — Food Safety Systems & Documentation",
@@ -1154,6 +1158,8 @@ const translations = {
     doc_ha_r2_c4: "Supplier and water body risk assessment; testing plan covering applicable scopes under No. 127 and No. 301/n; justification of drying concentration factor.",
     doc_ha_r2_c8: "Significant: mercury accumulation in pike is of particular concern; drying does not eliminate contaminants.",
     doc_ha_r2_c9: "OPRP-2 — procurement specification and evidence of compliance.",
+    share_label: "Share our page:",
+    share_copied: "✓ Link copied!",
   }
 };
 
@@ -1224,6 +1230,8 @@ function setLanguage(lang) {
 
   document.documentElement.lang = safeLang;
   localStorage.setItem("haccp_lang", safeLang);
+  
+  updateShareLinks();
 }
 
 langButtons.forEach((btn) => {
@@ -1481,5 +1489,51 @@ function detectInitialLang() {
   if (browserLang.startsWith("en")) return "en";
   return "ka";
 }
+
+// 8. Social Share Links & Copy URL
+function updateShareLinks() {
+  const canonical = document.querySelector('link[rel="canonical"]')?.href;
+  const pageUrl = canonical || window.location.href;
+  const encodedUrl = encodeURIComponent(pageUrl);
+  const encodedTitle = encodeURIComponent(document.title);
+
+  document.querySelectorAll('[data-share="fb"]').forEach((el) => {
+    el.href = `https://www.facebook.com/sharer/sharer.php?u=${encodedUrl}`;
+  });
+  document.querySelectorAll('[data-share="wa"]').forEach((el) => {
+    el.href = `https://wa.me/?text=${encodedTitle}%20${encodedUrl}`;
+  });
+  document.querySelectorAll('[data-share="tg"]').forEach((el) => {
+    el.href = `https://t.me/share/url?url=${encodedUrl}&text=${encodedTitle}`;
+  });
+  document.querySelectorAll('[data-share="li"]').forEach((el) => {
+    el.href = `https://www.linkedin.com/sharing/share-offsite/?url=${encodedUrl}`;
+  });
+  document.querySelectorAll('[data-share="x"]').forEach((el) => {
+    el.href = `https://x.com/intent/tweet?url=${encodedUrl}&text=${encodedTitle}`;
+  });
+}
+
+document.querySelectorAll('[data-share="copy"]').forEach((btn) => {
+  btn.addEventListener("click", () => {
+    const canonical = document.querySelector('link[rel="canonical"]')?.href;
+    const pageUrl = canonical || window.location.href;
+    const currentLang = localStorage.getItem("haccp_lang") || "ka";
+    const dict = translations[currentLang] || translations.ka;
+    const statusEl = btn.closest(".hero-share")?.querySelector(".share-copy-status");
+
+    navigator.clipboard.writeText(pageUrl).then(() => {
+      if (statusEl) {
+        statusEl.textContent = dict.share_copied;
+        statusEl.classList.add("visible");
+        setTimeout(() => {
+          statusEl.classList.remove("visible");
+        }, 1800);
+      }
+    });
+  });
+});
+
+updateShareLinks();
 
 setLanguage(detectInitialLang());
