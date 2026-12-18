@@ -2,14 +2,16 @@ const translations = {
   ka: {
     page_title: "თეზა HACCP — სურსათის უვნებლობის სისტემები და დოკუმენტაცია",
     top_banner: "✓ სურსათის ეროვნული სააგენტოს სტანდარტებით",
+    top_bar: "✓ სურსათის ეროვნული სააგენტოს სტანდარტებით",
     brand_name: "თეზა HACCP",
     logo_sub: "სურსათის უვნებლობა",
+    brand_sub: "სურსათის უვნებლობა",
     nav_about: "ჩვენს შესახებ",
     about_eyebrow: "ჩვენს შესახებ",
     about_title: "ვინ დგას ჩვენი საქმის უკან",
     about_intro: "ჩვენი გუნდი აერთიანებს სპეციალისტებს, რომელთა პროფესიული გზა ათწლეულების განმავლობაში უკავშირდება კვების პროდუქტების ტექნოლოგიას, ლაბორატორიულ და სანიტარიულ-ვეტერინარულ ზედამხედველობას, სტანდარტიზაციასა და HACCP-ის სისტემების პრაქტიკულ დანერგვას. გვჯერა, რომ სურსათის უვნებლობაზე საუბარი ყველაზე დამაჯერებელი მაშინ არის, როცა თეორიულ მოთხოვნებს რეალური საწარმოო და საველე გამოცდილება უმაგრებს ზურგს.",
     about_team_1_title: "ინჟინერ-ტექნოლოგები და HACCP კონსულტანტები",
-    about_team_1_desc: "სპეციალისტები ტექნოლოგიური განათლებითა და მრავალწლიანი პრაქტიკით კვების მრეწველობაში, წარმოების კონტროლის, სერტიფიცირებისა და სურსათის უვნებლობის სისტემების დანერგვის მიმართულებით, მათ შორის HoReCa-ს სექტორის HACCP ქოუჩინგის გამოცდილებით.",
+    about_team_1_desc: "სპეციალისტები ტექნოლოგიური განათლებითა და მრავალწლიანი პრაქტიკით კვების მრეწველობაში, წარმოების კონტროლის, სერტიფიცირებისა და სურსათის უვნებლობის სისტემების დანერგვის მიმართულებით — მათ შორის USDA-ს მიერ დაფინანსებული SQIL პროექტის (Land O'Lakes Venture37 და ISO Consulting LLC) ფარგლებში გადამზადებული HoReCa-ს სექტორის HACCP ქოუჩის კვალიფიკაციით.",
     about_team_2_title: "ვეტერინარულ-სანიტარიული და ჰიგიენური მიმართულება",
     about_team_2_desc: "ექიმ-ვეტერინარისა და სანიტარიულ-ჰიგიენური ექსპერტიზის გამოცდილების მქონე სპეციალისტი, რომელიც აფასებს სანიტარიულ პირობებს, ნედლეულისა და პროდუქციის უვნებლობასა და კონტროლის პრაქტიკულ ასპექტებს.",
     about_approach_title: "როგორ ვუდგებით საქმეს",
@@ -18,8 +20,10 @@ const translations = {
     nav_main: "მთავარი",
     nav_services: "სერვისები",
     nav_samples: "ნიმუში",
+    nav_contact: "კონტაქტი",
+    header_contact_btn: "დაგვიკავშირდით",
     nav_industries: "სფეროები",
-    hero_badge: "✓ USDA-ს პროექტის ფარგლებში სერტიფიცირებული HACCP ქოუჩი",
+    hero_badge: "✓ HACCP სისტემის დანერგვა და ეტიკეტირება საქართველოში",
     hero_title: "სურსათის უვნებლობა - თქვენი ბიზნესის წარმატების საფუძველი",
     hero_desc: "სურსათის უვნებლობისა და HACCP სისტემების საკონსულტაციო-საინფორმაციო მომსახურების ჯგუფი",
     hero_btn_primary: "დაგვიკავშირდით →",
@@ -330,6 +334,26 @@ const translations = {
     doc_prpsop_title: "წინაპირობის პროგრამები (PRP) და საოპერაციო პროცედურები (SOP)",
     doc_prp_h: "წინაპირობის პროგრამები (PRP)",
     doc_sop_h: "სტანდარტული საოპერაციო პროცედურები (SOP)",
+    doc_prp_1: "<strong>PRP-01:</strong> შენობა-ნაგებობების, საწარმოო სივრცეებისა და ინფრასტრუქტურის მოწყობისა და მოვლის პროგრამა",
+    doc_prp_2: "<strong>PRP-02:</strong> წყალმომარაგების, ყინულისა და ორთქლის უვნებლობის კონტროლის პროგრამა",
+    doc_prp_3: "<strong>PRP-03:</strong> დასუფთავების, რეცხვისა და დეზინფექციის პროგრამა (სანიტარიული გეგმა)",
+    doc_prp_4: "<strong>PRP-04:</strong> პერსონალის პირადი ჰიგიენისა და ჯანმრთელობის მდგომარეობის კონტროლის პროგრამა",
+    doc_prp_5: "<strong>PRP-05:</strong> მავნებლების კონტროლის (დერატიზაცია, დეზინსექცია) პროგრამა",
+    doc_prp_6: "<strong>PRP-06:</strong> ნარჩენების მართვისა და გატანის პროგრამა",
+    doc_prp_7: "<strong>PRP-07:</strong> ნედლეულის მიღების, სასაქონლო მეზობლობის, შენახვისა და ტრანსპორტირების პროგრამა",
+    doc_prp_8: "<strong>PRP-08:</strong> მოწყობილობებისა და საზომი ხელსაწყოების (თერმომეტრების, სასწორების) ტექნიკური მომსახურებისა და კალიბრაციის პროგრამა",
+    doc_prp_9: "<strong>PRP-09:</strong> ალერგენების მართვისა და ჯვარედინი დაბინძურების პრევენციის პროგრამა",
+    doc_prp_10: "<strong>PRP-10:</strong> მიკვლევადობისა და ბაზრიდან პროდუქტის გამოთხოვის პროგრამა",
+    doc_sop_1: "<strong>SOP-01:</strong> ნედლეულისა და შესაფუთი მასალების მიღებისა და შემოწმების პროცედურა",
+    doc_sop_2: "<strong>SOP-02:</strong> ნედლი და მზა პროდუქციის ნაკადების სივრცული და დროითი გამიჯვნის პროტოკოლი",
+    doc_sop_3: "<strong>SOP-03:</strong> გაყინული ნედლეულის გალღობის (დეფროსტაციის) პროცედურა",
+    doc_sop_4: "<strong>SOP-04:</strong> თერმული დამუშავების, სწრაფი გაციებისა და ცხლად შენახვის პროცედურა",
+    doc_sop_5: "<strong>SOP-05:</strong> სამზარეულოსა და საწარმოო ინვენტარის ფერადი კოდირების (დაფები, დანები, საწმენდი ინვენტარი) ინსტრუქცია",
+    doc_sop_6: "<strong>SOP-06:</strong> ხელების დაბანისა და სანიტარიული დამუშავების სამუშაო ინსტრუქცია",
+    doc_sop_7: "<strong>SOP-07:</strong> სარეცხი და სადეზინფექციო ხსნარების მომზადებისა და უსაფრთხო შენახვის ინსტრუქცია",
+    doc_sop_8: "<strong>SOP-08:</strong> მინისა და მყიფე პლასტმასის კონტროლის ინსტრუქცია",
+    doc_sop_9: "<strong>SOP-09:</strong> შეუსაბამო პროდუქტის იდენტიფიცირების, იზოლირებისა და განკარგვის პროცედურა",
+    doc_sop_10: "<strong>SOP-10:</strong> შიდა აუდიტის, ვერიფიკაციისა და ვალიდაციის ჩატარების პროცედურა",
     doc_tr_title: "პერსონალის პრაქტიკული სწავლება ჰიგიენასა და HACCP-ის სისტემაში",
     doc_tr_intro: "სურსათის უვნებლობის საუკეთესო დოკუმენტაციაც კი ვერ იმუშავებს, თუ თანამშრომლებმა არ იციან თავიანთი ყოველდღიური მოვალეობები. ჩვენ ვატარებთ პრაქტიკულ, ობიექტის სპეციფიკაზე მორგებულ ტრენინგებს როგორც HoReCa-ს პერსონალისთვის, ისე საწარმოების, სპეციალიზებული მარკეტებისა და საწყობების თანამშრომლებისთვის.",
     doc_tr_m1_t: "1. სურსათის უვნებლობის საფუძვლები და საფრთხეები",
@@ -372,14 +396,16 @@ const translations = {
   ru: {
     page_title: "ТЕЗА HACCP — Системы пищевой безопасности и документация",
     top_banner: "✓ По стандартам Национального агентства продовольствия",
+    top_bar: "✓ По стандартам Национального агентства продовольствия",
     brand_name: "ТЕЗА HACCP",
     logo_sub: "Пищевая безопасность",
+    brand_sub: "Пищевая безопасность",
     nav_about: "О нас",
     about_eyebrow: "О нас",
     about_title: "Кто стоит за нашей работой",
     about_intro: "Наша команда объединяет специалистов, чей профессиональный путь на протяжении десятилетий связан с технологией пищевых продуктов, лабораторным и санитарно-ветеринарным надзором, стандартизацией и практическим внедрением систем HACCP. Мы убеждены, что разговор о пищевой безопасности наиболее убедителен тогда, когда теоретические требования подкреплены реальным производственным и полевым опытом.",
     about_team_1_title: "Инженеры-технологи и консультанты HACCP",
-    about_team_1_desc: "Специалисты с технологическим образованием и многолетней практикой в пищевой промышленности, в области производственного контроля, сертификации и внедрения систем пищевой безопасности, включая опыт HACCP-коучинга в секторе HoReCa.",
+    about_team_1_desc: "Специалисты с технологическим образованием и многолетним опытом в пищевой промышленности, контроле производства, сертификации и внедрении систем пищевой безопасности — включая квалификацию HACCP-коуча для сектора HoReCa, полученную в рамках финансируемого USDA проекта SQIL (Land O'Lakes Venture37 и ISO Consulting LLC).",
     about_team_2_title: "Ветеринарно-санитарное и гигиеническое направление",
     about_team_2_desc: "Специалист с опытом работы ветеринарным врачом и проведения санитарно-гигиенической экспертизы, который оценивает санитарные условия, безопасность сырья и готовой продукции, а также практические аспекты контроля.",
     about_approach_title: "Наш подход к работе",
@@ -389,8 +415,10 @@ const translations = {
     nav_process: "Как мы работаем",
     nav_services: "Услуги",
     nav_samples: "Образец",
+    nav_contact: "Контакт",
+    header_contact_btn: "Связаться с нами",
     nav_industries: "Сферы бизнеса",
-    hero_badge: "✓ Сертифицированный HACCP-коуч в рамках проекта USDA",
+    hero_badge: "✓ Внедрение системы HACCP и разработка этикета в Грузии",
     hero_title: "Пищевая безопасность — основа успеха вашего бизнеса",
     hero_desc: "Консультационно-информационная группа по пищевой безопасности и системам HACCP",
     hero_btn_primary: "Свяжитесь с нами →",
@@ -726,6 +754,26 @@ const translations = {
     doc_prpsop_title: "Программы предварительных условий (PRP) и стандартные процедуры (SOP)",
     doc_prp_h: "Программы предварительных условий (PRP)",
     doc_sop_h: "Стандартные операционные процедуры (SOP)",
+    doc_prp_1: "<strong>PRP-01:</strong> Программа эксплуатации, обслуживания и содержания зданий и производственной инфраструктуры",
+    doc_prp_2: "<strong>PRP-02:</strong> Программа контроля безопасности воды, льда и пара",
+    doc_prp_3: "<strong>PRP-03:</strong> Программа очистки, мойки и дезинфекции",
+    doc_prp_4: "<strong>PRP-04:</strong> Программа личной гигиены и контроля состояния здоровья персонала",
+    doc_prp_5: "<strong>PRP-05:</strong> Программа борьбы с вредителями",
+    doc_prp_6: "<strong>PRP-06:</strong> Программа управления отходами",
+    doc_prp_7: "<strong>PRP-07:</strong> Программа приема, хранения, товарной близости и транспортировки сырья",
+    doc_prp_8: "<strong>PRP-08:</strong> Программа обслуживания и калибровки оборудования и измерительных приборов",
+    doc_prp_9: "<strong>PRP-09:</strong> Программа управления аллергенами и предотвращения перекрестного загрязнения",
+    doc_prp_10: "<strong>PRP-10:</strong> Программа прослеживаемости и отзывов продукции",
+    doc_sop_1: "<strong>SOP-01:</strong> Процедура приема и проверки сырья и упаковочных материалов",
+    doc_sop_2: "<strong>SOP-02:</strong> Протокол пространственного и временного разделения сырья и готовой продукции",
+    doc_sop_3: "<strong>SOP-03:</strong> Процедура размораживания замороженного сырья",
+    doc_sop_4: "<strong>SOP-04:</strong> Процедура термической обработки, быстрого охлаждения и хранения",
+    doc_sop_5: "<strong>SOP-05:</strong> Инструкция по цветовой маркировке кухонного и производственного инвентаря",
+    doc_sop_6: "<strong>SOP-06:</strong> Инструкция по мытью рук и санитарной обработке",
+    doc_sop_7: "<strong>SOP-07:</strong> Инструкция по приготовлению и безопасному хранению моющих и дезинфицирующих растворов",
+    doc_sop_8: "<strong>SOP-08:</strong> Инструкция по контролю стекла и хрупкого пластика",
+    doc_sop_9: "<strong>SOP-09:</strong> Процедура идентификации, изоляции и утилизации несоответствующей продукции",
+    doc_sop_10: "<strong>SOP-10:</strong> Процедура внутреннего аудита, верификации и валидации",
     doc_tr_title: "Практическое обучение персонала по гигиене и системе HACCP",
     doc_tr_intro: "Даже самая лучшая документация не будет работать, если сотрудники не знают своих ежедневных обязанностей. Мы проводим практические тренинги, адаптированные под специфику объекта — для персонала HoReCa, производств, специализированных маркетов и складов.",
     doc_tr_m1_t: "1. Основы пищевой безопасности и опасности",
@@ -768,14 +816,16 @@ const translations = {
   en: {
     page_title: "TEZA HACCP — Food Safety Systems & Documentation",
     top_banner: "✓ Aligned with National Food Agency Standards",
+    top_bar: "✓ Aligned with National Food Agency Standards",
     brand_name: "TEZA HACCP",
     logo_sub: "Food Safety",
+    brand_sub: "Food Safety",
     nav_about: "About Us",
     about_eyebrow: "About Us",
     about_title: "Who Stands Behind Our Work",
     about_intro: "Our team brings together specialists whose professional path over decades has been dedicated to food technology, laboratory and sanitary-veterinary supervision, standardization, and the practical implementation of HACCP systems. We believe that discussions on food safety are most convincing when theoretical requirements are backed by real production and field experience.",
     about_team_1_title: "Food Technologists & HACCP Consultants",
-    about_team_1_desc: "Specialists with engineering backgrounds and years of hands-on practice in the food industry, covering production control, certification, and food safety system implementation, including HACCP coaching experience in the HoReCa sector.",
+    about_team_1_desc: "Specialists with food engineering backgrounds and decades of experience in food production, process control, certification, and food safety implementation—including a HoReCa HACCP Coach trained under the USDA-funded SQIL project (Land O'Lakes Venture37 & ISO Consulting LLC).",
     about_team_2_title: "Veterinary-Sanitary & Hygiene Direction",
     about_team_2_desc: "A specialist with background as a veterinarian and in sanitary-hygienic expertise, assessing sanitary conditions, the safety of raw materials and finished products, and practical control measures.",
     about_approach_title: "How We Approach Our Work",
@@ -785,8 +835,10 @@ const translations = {
     nav_process: "How It Works",
     nav_services: "Services",
     nav_samples: "Sample",
+    nav_contact: "Contact",
+    header_contact_btn: "Contact Us",
     nav_industries: "Industries",
-    hero_badge: "✓ USDA-Project Certified HACCP Coach",
+    hero_badge: "✓ Implementation of the HACCP system and labeling in Georgia",
     hero_title: "Food Safety — The Foundation of Your Business Success",
     hero_desc: "Food safety and HACCP systems consulting and information service group",
     hero_btn_primary: "Contact Us →",
@@ -1122,6 +1174,26 @@ const translations = {
     doc_prpsop_title: "Prerequisite Programs (PRP) & Standard Operating Procedures (SOP)",
     doc_prp_h: "Prerequisite Programs (PRP)",
     doc_sop_h: "Standard Operating Procedures (SOP)",
+    doc_prp_1: "<strong>PRP-01:</strong> Building, facility, infrastructure, maintenance, and housekeeping program",
+    doc_prp_2: "<strong>PRP-02:</strong> Water, ice, and steam safety control program",
+    doc_prp_3: "<strong>PRP-03:</strong> Cleaning, washing, and disinfection program",
+    doc_prp_4: "<strong>PRP-04:</strong> Personal hygiene and employee health control program",
+    doc_prp_5: "<strong>PRP-05:</strong> Pest management program",
+    doc_prp_6: "<strong>PRP-06:</strong> Waste management and disposal program",
+    doc_prp_7: "<strong>PRP-07:</strong> Raw material receiving, product placement, storage, and transport program",
+    doc_prp_8: "<strong>PRP-08:</strong> Equipment and measuring instrument maintenance and calibration program",
+    doc_prp_9: "<strong>PRP-09:</strong> Allergen management and cross-contact prevention program",
+    doc_prp_10: "<strong>PRP-10:</strong> Traceability and product recall program",
+    doc_sop_1: "<strong>SOP-01:</strong> Raw material and packaging receiving and inspection procedure",
+    doc_sop_2: "<strong>SOP-02:</strong> Raw and finished product flow separation protocol",
+    doc_sop_3: "<strong>SOP-03:</strong> Frozen raw material thawing procedure",
+    doc_sop_4: "<strong>SOP-04:</strong> Thermal processing, rapid cooling, and hot/cold holding procedure",
+    doc_sop_5: "<strong>SOP-05:</strong> Color-coding instruction for kitchen equipment and utensils",
+    doc_sop_6: "<strong>SOP-06:</strong> Handwashing and hygienic hand treatment procedure",
+    doc_sop_7: "<strong>SOP-07:</strong> Cleaning and disinfectant solution preparation and storage instruction",
+    doc_sop_8: "<strong>SOP-08:</strong> Glass and brittle plastic control instruction",
+    doc_sop_9: "<strong>SOP-09:</strong> Nonconforming product identification, isolation, and disposition procedure",
+    doc_sop_10: "<strong>SOP-10:</strong> Internal audit, verification, and validation procedure",
     doc_tr_title: "Practical Staff Training in Hygiene & HACCP",
     doc_tr_intro: "Even the best food safety documentation won't work unless employees know their daily responsibilities. We deliver practical, facility-tailored training for HoReCa teams, food producers, specialty markets, and warehouses.",
     doc_tr_m1_t: "1. Food Safety Fundamentals & Hazards",
@@ -1197,12 +1269,17 @@ function setLanguage(lang) {
 
   langOptions.forEach((btn) => {
     btn.classList.toggle("active", btn.dataset.lang === safeLang);
+    btn.setAttribute("aria-checked", String(btn.dataset.lang === safeLang));
   });
 
   document.querySelectorAll("[data-i18n]").forEach((el) => {
     const key = el.getAttribute("data-i18n");
     if (dict[key] !== undefined) {
-      el.textContent = dict[key];
+      if (/<[a-z][\s\S]*>/i.test(dict[key])) {
+        el.innerHTML = dict[key];
+      } else {
+        el.textContent = dict[key];
+      }
     }
   });
 
@@ -1515,14 +1592,15 @@ function updateShareLinks() {
 }
 
 document.querySelectorAll('[data-share="copy"]').forEach((btn) => {
-  btn.addEventListener("click", () => {
+  btn.addEventListener("click", async () => {
     const canonical = document.querySelector('link[rel="canonical"]')?.href;
     const pageUrl = canonical || window.location.href;
     const currentLang = localStorage.getItem("haccp_lang") || "ka";
     const dict = translations[currentLang] || translations.ka;
     const statusEl = btn.closest(".hero-share")?.querySelector(".share-copy-status");
 
-    navigator.clipboard.writeText(pageUrl).then(() => {
+    try {
+      await copyText(pageUrl);
       if (statusEl) {
         statusEl.textContent = dict.share_copied;
         statusEl.classList.add("visible");
@@ -1530,7 +1608,12 @@ document.querySelectorAll('[data-share="copy"]').forEach((btn) => {
           statusEl.classList.remove("visible");
         }, 1800);
       }
-    });
+    } catch {
+      if (statusEl) {
+        statusEl.textContent = pageUrl;
+        statusEl.classList.add("visible");
+      }
+    }
   });
 });
 

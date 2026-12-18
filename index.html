@@ -38,8 +38,10 @@
         "alternateName": "TEZA HACCP",
         "url": "https://tezahaccp.ge/",
         "logo": "https://tezahaccp.ge/logo-icon-favicons/android-chrome-512x512.png",
-        "telephone": "+995555637701",
+        "image": "https://tezahaccp.ge/logo-icon-favicons/android-chrome-512x512.png",
+        "telephone": ["+995555637701", "+995558586894"],
         "email": "info@tezahaccp.ge",
+        "hasMap": "https://maps.app.goo.gl/F6m2upFCKyyXKHUo8",
         "address": {
           "@type": "PostalAddress",
           "streetAddress": "ვაჟა ფშაველას 98",
@@ -51,7 +53,11 @@
           "name": "Georgia"
         },
         "availableLanguage": ["ka", "ru", "en"],
-        "description": "სურსათის უვნებლობისა და HACCP სისტემების დანერგვა, შიდა აუდიტი, დოკუმენტაციის შემუშავება და პერსონალის ტრენინგი საქართველოში."
+        "description": "სურსათის უვნებლობისა და HACCP სისტემების დანერგვა, შიდა აუდიტი, დოკუმენტაციის შემუშავება და პერსონალის ტრენინგი საქართველოში.",
+        "sameAs": [
+          "https://www.facebook.com/tezahaccp/",
+          "https://www.linkedin.com/company/tezahaccp/"
+        ]
       }
     </script>
     <link rel="icon" href="logo-icon-favicons/favicon.ico" sizes="48x48" />
@@ -185,28 +191,13 @@
             </div>
           </div>
 
-          <span class="phone-dropdown-wrap">
-            <button
-              type="button"
-              class="phone-link phone-trigger"
-              data-phone="+995555637701"
-              aria-expanded="false"
-            >
-              📞 +995 555 63 77 01 ▾
-            </button>
-
-            <div class="phone-menu" role="menu">
-              <a href="tel:+995555637701" data-i18n="phone_call">დარეკვა</a>
-              <button
-                type="button"
-                class="copy-phone-btn"
-                data-phone="+995555637701"
-                data-i18n="phone_copy"
-              >
-                დაკოპირება
-              </button>
-            </div>
-          </span>
+          <a
+            href="#contact"
+            class="header-contact-btn"
+            data-i18n="header_contact_btn"
+          >
+            დაგვიკავშირდით
+          </a>
 
           <button
             type="button"
@@ -230,7 +221,7 @@
         <div class="container hero-grid">
           <div class="hero-content">
             <span class="badge" data-i18n="hero_badge">
-              ✓ USDA-ს პროექტის ფარგლებში სერტიფიცირებული HACCP ქოუჩი
+              ✓ HACCP სისტემის დანერგვა და ეტიკეტირება საქართველოში
             </span>
             <h1 data-i18n="hero_title">
               სურსათის უვნებლობა - თქვენი ბიზნესის წარმატების საფუძველი
@@ -476,8 +467,10 @@
               <p data-i18n="about_team_1_desc">
                 სპეციალისტები ტექნოლოგიური განათლებითა და მრავალწლიანი პრაქტიკით
                 კვების მრეწველობაში, წარმოების კონტროლის, სერტიფიცირებისა და
-                სურსათის უვნებლობის სისტემების დანერგვის მიმართულებით, მათ შორის
-                HoReCa-ს სექტორის HACCP ქოუჩინგის გამოცდილებით.
+                სურსათის უვნებლობის სისტემების დანერგვის მიმართულებით — მათ
+                შორის USDA-ს მიერ დაფინანსებული SQIL პროექტის (Land O'Lakes
+                Venture37 და ISO Consulting LLC) ფარგლებში გადამზადებული
+                HoReCa-ს სექტორის HACCP ქოუჩის კვალიფიკაციით.
               </p>
             </article>
 
@@ -852,47 +845,120 @@
 
     <footer class="site-footer">
       <div class="container footer-inner">
-        <div class="footer-contacts">
-          <span class="phone-dropdown-wrap">
-            <button
-              type="button"
-              class="phone-link phone-trigger"
-              data-phone="+995555637701"
-              aria-expanded="false"
-            >
-              📞 +995 555 63 77 01 ▾
-            </button>
-
-            <div class="phone-menu" role="menu">
-              <a href="tel:+995555637701" data-i18n="phone_call">დარეკვა</a>
+        <div class="footer-top">
+          <div class="footer-contacts">
+            <span class="phone-dropdown-wrap">
               <button
                 type="button"
-                class="copy-phone-btn"
+                class="phone-link phone-trigger"
                 data-phone="+995555637701"
-                data-i18n="phone_copy"
+                aria-expanded="false"
               >
-                დაკოპირება
+                📞 +995 555 63 77 01 ▾
               </button>
-            </div>
-          </span>
-          <a href="mailto:info@tezahaccp.ge" class="footer-link"
-            >✉️ info@tezahaccp.ge</a
-          >
-          <a
-            href="https://maps.app.goo.gl/F6m2upFCKyyXKHUo8"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="footer-link"
-            data-i18n="contact_loc"
-          >
-            📍 ვაჟა ფშაველას 98, ქ. ბათუმი
-          </a>
+
+              <div class="phone-menu" role="menu">
+                <a href="tel:+995555637701" data-i18n="phone_call">დარეკვა</a>
+                <button
+                  type="button"
+                  class="copy-phone-btn"
+                  data-phone="+995555637701"
+                  data-i18n="phone_copy"
+                >
+                  დაკოპირება
+                </button>
+              </div>
+            </span>
+
+            <span class="phone-dropdown-wrap">
+              <button
+                type="button"
+                class="phone-link phone-trigger"
+                data-phone="+995558586894"
+                aria-expanded="false"
+              >
+                📞 +995 558 58 68 94 ▾
+              </button>
+
+              <div class="phone-menu" role="menu">
+                <a href="tel:+995558586894" data-i18n="phone_call">დარეკვა</a>
+                <button
+                  type="button"
+                  class="copy-phone-btn"
+                  data-phone="+995558586894"
+                  data-i18n="phone_copy"
+                >
+                  დაკოპირება
+                </button>
+              </div>
+            </span>
+
+            <a href="mailto:info@tezahaccp.ge" class="footer-link"
+              >✉️ info@tezahaccp.ge</a
+            >
+
+            <a
+              href="https://maps.app.goo.gl/F6m2upFCKyyXKHUo8"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-link"
+              data-i18n="contact_loc"
+            >
+              📍 ვაჟა ფშაველას 98, ქ. ბათუმი
+            </a>
+          </div>
+
+          <div class="footer-socials" aria-label="Social media">
+            <a
+              href="https://www.facebook.com/tezahaccp/"
+              target="_blank"
+              rel="noopener noreferrer me"
+              class="footer-social-link footer-social-fb"
+              aria-label="TEZA HACCP Facebook"
+            >
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.13 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99C18.34 21.13 22 16.99 22 12z"
+                />
+              </svg>
+              <span>Facebook</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/company/tezahaccp/"
+              target="_blank"
+              rel="noopener noreferrer me"
+              class="footer-social-link footer-social-li"
+              aria-label="TEZA HACCP LinkedIn"
+            >
+              <svg
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"
+                />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
         </div>
 
-        <p class="footer-copy">
-          © 2026 თეზა HACCP.
-          <span data-i18n="footer_rights">ყველა უფლება დაცულია.</span>
-        </p>
+        <div class="footer-bottom">
+          <p class="footer-copy">
+            © 2026 <span data-i18n="brand_name">თეზა HACCP</span>.
+            <span data-i18n="footer_rights">ყველა უფლება დაცულია.</span>
+          </p>
+        </div>
       </div>
     </footer>
 
