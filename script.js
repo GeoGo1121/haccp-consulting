@@ -1558,6 +1558,9 @@ document.addEventListener("click", () => {
 });
 
 function detectInitialLang() {
+  const pageDefaultLang = document.documentElement.dataset.defaultLang;
+  if (pageDefaultLang && translations[pageDefaultLang]) return pageDefaultLang;
+
   const saved = localStorage.getItem("haccp_lang");
   if (saved && translations[saved]) return saved;
 

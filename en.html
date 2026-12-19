@@ -1,0 +1,990 @@
+<!doctype html>
+<html lang="en" data-default-lang="en">
+  <head>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtm.js?id=GTM-MGGGZZ5M"
+    ></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+    </script>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>TEZA HACCP — Food Safety Systems &amp; Documentation</title>
+    <meta
+      name="description"
+      content="HACCP system implementation, internal audits, custom SOP documentation, staff training, and food labeling in Batumi and across Georgia — aligned with National Food Agency standards."
+    />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://tezahaccp.ge/en.html" />
+    <link rel="alternate" hreflang="en" href="https://tezahaccp.ge/en.html" />
+    <link rel="alternate" hreflang="x-default" href="https://tezahaccp.ge/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="TEZA HACCP" />
+    <meta property="og:locale" content="en_US" />
+    <meta
+      property="og:title"
+      content="TEZA HACCP — Food Safety Systems & Documentation"
+    />
+    <meta
+      property="og:description"
+      content="HACCP system implementation, internal audits, SOP instructions, and daily monitoring logs for HoReCa, food producers, and retail facilities in Georgia."
+    />
+    <meta property="og:url" content="https://tezahaccp.ge/en.html" />
+    <meta
+      property="og:image"
+      content="https://tezahaccp.ge/logo-icon-favicons/android-chrome-512x512.png"
+    />
+
+    <!-- Schema.org JSON-LD -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfessionalService",
+        "name": "TEZA HACCP",
+        "url": "https://tezahaccp.ge/en.html",
+        "logo": "https://tezahaccp.ge/logo-icon-favicons/android-chrome-512x512.png",
+        "image": "https://tezahaccp.ge/logo-icon-favicons/android-chrome-512x512.png",
+        "telephone": ["+995555637701", "+995558586894"],
+        "email": "info@tezahaccp.ge",
+        "hasMap": "https://maps.app.goo.gl/F6m2upFCKyyXKHUo8",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "98 Vazha-Pshavela St",
+          "addressLocality": "Batumi",
+          "addressCountry": "GE"
+        },
+        "areaServed": {
+          "@type": "Country",
+          "name": "Georgia"
+        },
+        "knowsLanguage": ["en", "ka", "ru"],
+        "description": "Food safety and HACCP system implementation, internal audits, documentation development, and staff training across Georgia.",
+        "sameAs": [
+          "https://www.facebook.com/tezahaccp/",
+          "https://www.linkedin.com/company/tezahaccp/"
+        ]
+      }
+    </script>
+    <link rel="icon" href="logo-icon-favicons/favicon.ico" sizes="48x48" />
+    <link
+      rel="icon"
+      href="logo-icon-favicons/favicon.svg"
+      type="image/svg+xml"
+    />
+    <link
+      rel="icon"
+      href="logo-icon-favicons/favicon-32x32.png"
+      type="image/png"
+      sizes="32x32"
+    />
+    <link
+      rel="icon"
+      href="logo-icon-favicons/favicon-16x16.png"
+      type="image/png"
+      sizes="16x16"
+    />
+    <link
+      rel="apple-touch-icon"
+      href="logo-icon-favicons/apple-touch-icon.png"
+    />
+    <link rel="manifest" href="logo-icon-favicons/site.webmanifest" />
+
+    <!-- Google Fonts: Noto Sans Georgian + Noto Sans (Georgian, Cyrillic, Latin) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+Georgian:wght@400;500;600;700&family=Noto+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Top Announcement Bar -->
+    <div class="top-bar">
+      <div class="container top-bar-inner">
+        <span data-i18n="top_banner">
+          ✓ Aligned with National Food Agency Standards
+        </span>
+      </div>
+    </div>
+
+    <!-- Sticky Header & Navigation -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="./en.html" class="logo" aria-label="TEZA HACCP - Home">
+          <span class="logo-icon">
+            <img
+              src="logo-icon.svg"
+              alt="Teza HACCP Logo"
+              width="54"
+              height="36"
+            />
+          </span>
+          <div class="logo-text">
+            <strong data-i18n="brand_name">TEZA HACCP</strong>
+            <small data-i18n="logo_sub">Food Safety</small>
+          </div>
+        </a>
+
+        <nav class="main-nav" id="mainNav">
+          <a href="./en.html" data-i18n="nav_main">Home</a>
+          <a href="#about" data-i18n="nav_about">About Us</a>
+          <a href="#services" data-i18n="nav_services">Services</a>
+          <a href="./documentation.html" data-i18n="nav_samples">Sample</a>
+          <a href="#contact" data-i18n="nav_contact">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <!-- GE / RU / EN Switcher (inline on >768px, dropdown at <=768px) -->
+          <div class="lang-switcher-wrap" id="langSwitcherWrap">
+            <div
+              class="lang-inline"
+              role="group"
+              aria-label="Language switcher"
+            >
+              <button type="button" class="lang-btn" data-lang="ka">
+                GEO
+              </button>
+              <span class="lang-divider">|</span>
+              <button type="button" class="lang-btn" data-lang="ru">RUS</button>
+              <span class="lang-divider">|</span>
+              <button type="button" class="lang-btn active" data-lang="en">
+                ENG
+              </button>
+            </div>
+
+            <div class="lang-dropdown">
+              <button
+                type="button"
+                class="lang-trigger"
+                id="langTrigger"
+                aria-expanded="false"
+                aria-controls="langMenu"
+                aria-label="Language switcher"
+              >
+                <span id="langCurrentLabel">ENG</span>
+                <span class="lang-caret">▾</span>
+              </button>
+
+              <div class="lang-menu" id="langMenu" role="menu">
+                <button
+                  type="button"
+                  class="lang-option"
+                  data-lang="ka"
+                  role="menuitem"
+                >
+                  GEO
+                </button>
+                <button
+                  type="button"
+                  class="lang-option"
+                  data-lang="ru"
+                  role="menuitem"
+                >
+                  RUS
+                </button>
+                <button
+                  type="button"
+                  class="lang-option active"
+                  data-lang="en"
+                  role="menuitem"
+                >
+                  ENG
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <a
+            href="#contact"
+            class="header-contact-btn"
+            data-i18n="header_contact_btn"
+          >
+            Contact Us
+          </a>
+
+          <button
+            type="button"
+            class="mobile-toggle"
+            id="mobileToggle"
+            aria-label="Toggle Menu"
+            aria-expanded="false"
+            aria-controls="mainNav"
+          >
+            <span></span>
+            <span></span>
+            <span></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <span class="badge" data-i18n="hero_badge">
+              ✓ Implementation of the HACCP system and labeling in Georgia
+            </span>
+            <h1 data-i18n="hero_title">
+              Food Safety — The Foundation of Your Business Success
+            </h1>
+            <p class="hero-desc" data-i18n="hero_desc">
+              Food safety and HACCP systems consulting and information service
+              group
+            </p>
+
+            <div class="hero-cta-group">
+              <a
+                href="#contact"
+                class="btn btn-primary"
+                data-i18n="hero_btn_primary"
+                >Contact Us →</a
+              >
+              <a
+                href="#services"
+                class="btn btn-outline"
+                data-i18n="hero_btn_secondary"
+                >Package Contents</a
+              >
+            </div>
+
+            <div class="hero-trust">
+              <p class="trust-caption" data-i18n="hero_trust_caption">
+                Trusted by 1,500+ businesses in Georgia
+              </p>
+              <div class="trust-pills">
+                <span class="trust-pill" data-i18n="badge_nfa">
+                  ✓ National Food Agency
+                </span>
+                <span class="trust-pill">ISO 22000</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-side">
+            <!-- Hero Side Services List -->
+            <aside class="hero-services-panel" aria-label="Services overview">
+              <h2 class="hero-services-heading" data-i18n="hero_srv_heading">
+                We Offer
+              </h2>
+              <ul class="hero-services-list">
+                <li data-i18n="hero_srv_1">HACCP System Implementation</li>
+                <li data-i18n="hero_srv_2">Internal Audit</li>
+                <li data-i18n="hero_srv_3">Staff Training</li>
+                <li data-i18n="hero_srv_4">Documentation Development</li>
+                <li data-i18n="hero_srv_5">Food Labeling</li>
+                <li data-i18n="hero_srv_6">Regulatory Updates</li>
+              </ul>
+            </aside>
+
+            <!-- Share Bar -->
+            <div class="hero-share">
+              <span class="hero-share-label" data-i18n="share_label">
+                Share our page:
+              </span>
+              <div class="share-icons">
+                <a
+                  href="#"
+                  class="share-icon-btn share-fb"
+                  data-share="fb"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Facebook"
+                  title="Facebook"
+                >
+                  <svg
+                    width="17"
+                    height="17"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.13 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99C18.34 21.13 22 16.99 22 12z"
+                    />
+                  </svg>
+                </a>
+
+                <a
+                  href="#"
+                  class="share-icon-btn share-wa"
+                  data-share="wa"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="WhatsApp"
+                  title="WhatsApp"
+                >
+                  <svg
+                    width="17"
+                    height="17"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.49 0 .14 5.35.14 11.92c0 2.1.55 4.15 1.59 5.96L0 24l6.29-1.65a11.88 11.88 0 0 0 5.77 1.47h.01c6.57 0 11.92-5.35 11.92-11.92 0-3.18-1.24-6.17-3.47-8.42zM12.07 21.8h-.01a9.87 9.87 0 0 1-5.03-1.38l-.36-.21-3.73.98 1-3.64-.24-.37a9.86 9.86 0 0 1-1.52-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.83 9.83 0 0 1 2.89 7c0 5.45-4.44 9.87-9.9 9.87zm5.42-7.41c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.22 3.08c.15.2 2.1 3.21 5.09 4.5.71.31 1.27.49 1.7.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"
+                    />
+                  </svg>
+                </a>
+
+                <a
+                  href="#"
+                  class="share-icon-btn share-tg"
+                  data-share="tg"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="Telegram"
+                  title="Telegram"
+                >
+                  <svg
+                    width="17"
+                    height="17"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M11.944 0A12 12 0 0 0 0 12a12 12 0 0 0 12 12 12 12 0 0 0 12-12A12 12 0 0 0 12 0a12 12 0 0 0-.056 0zm4.962 7.224c.1-.002.321.023.465.14a.506.506 0 0 1 .171.325c.016.093.036.306.02.472-.18 1.898-.962 6.502-1.36 8.627-.168.9-.499 1.201-.82 1.23-.696.065-1.225-.46-1.9-.902-1.056-.693-1.653-1.124-2.678-1.8-1.185-.78-.417-1.21.258-1.91.177-.184 3.247-2.977 3.307-3.23.007-.032.014-.15-.056-.212s-.174-.041-.249-.024c-.106.024-1.793 1.14-5.061 3.345-.48.33-.913.49-1.302.48-.428-.008-1.252-.241-1.865-.44-.752-.245-1.349-.374-1.297-.789.027-.216.325-.437.893-.663 3.498-1.524 5.83-2.529 6.998-3.014 3.332-1.386 4.025-1.627 4.476-1.635z"
+                    />
+                  </svg>
+                </a>
+
+                <a
+                  href="#"
+                  class="share-icon-btn share-li"
+                  data-share="li"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="LinkedIn"
+                  title="LinkedIn"
+                >
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"
+                    />
+                  </svg>
+                </a>
+
+                <a
+                  href="#"
+                  class="share-icon-btn share-x"
+                  data-share="x"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label="X"
+                  title="X"
+                >
+                  <svg
+                    width="15"
+                    height="15"
+                    viewBox="0 0 24 24"
+                    fill="currentColor"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"
+                    />
+                  </svg>
+                </a>
+
+                <button
+                  type="button"
+                  class="share-icon-btn share-copy"
+                  data-share="copy"
+                  aria-label="Copy link"
+                  title="Copy link"
+                >
+                  <svg
+                    width="16"
+                    height="16"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2.2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <path
+                      d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"
+                    />
+                    <path
+                      d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"
+                    />
+                  </svg>
+                </button>
+              </div>
+              <span class="share-copy-status" aria-live="polite"></span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Navy Trust Strip -->
+      <section class="navy-strip">
+        <div class="container strip-grid">
+          <div class="strip-item" data-i18n="strip_2">
+            ⏱ Prepared in 10-15 Days
+          </div>
+          <div class="strip-item" data-i18n="strip_3">
+            ⚙ Tailored Approach
+          </div>
+          <div class="strip-item" data-i18n="strip_4">
+            🛡 Inspection Support
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us Section -->
+      <section class="section section-alt" id="about">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow" data-i18n="about_eyebrow"
+              >About Us</span
+            >
+            <h2 data-i18n="about_title">Who Stands Behind Our Work</h2>
+            <p class="about-lead" data-i18n="about_intro">
+              Our team brings together specialists whose professional path over
+              decades has been dedicated to food technology, laboratory and
+              sanitary-veterinary supervision, standardization, and the
+              practical implementation of HACCP systems. We believe that
+              discussions on food safety are most convincing when theoretical
+              requirements are backed by real production and field experience.
+            </p>
+          </div>
+
+          <div class="about-grid">
+            <article class="about-card">
+              <div class="about-card-icon">🎓</div>
+              <h3 data-i18n="about_team_1_title">
+                Food Technologists &amp; HACCP Consultants
+              </h3>
+              <p data-i18n="about_team_1_desc">
+                Specialists with food engineering backgrounds and decades of
+                experience in food production, process control, certification,
+                and food safety implementation—including a HoReCa HACCP Coach
+                trained under the USDA-funded SQIL project (Land O'Lakes
+                Venture37 &amp; ISO Consulting LLC).
+              </p>
+            </article>
+
+            <article class="about-card">
+              <div class="about-card-icon">🔬</div>
+              <h3 data-i18n="about_team_2_title">
+                Veterinary-Sanitary &amp; Hygiene Direction
+              </h3>
+              <p data-i18n="about_team_2_desc">
+                A specialist with background as a veterinarian and in
+                sanitary-hygienic expertise, assessing sanitary conditions, the
+                safety of raw materials and finished products, and practical
+                control measures.
+              </p>
+            </article>
+          </div>
+
+          <div class="about-approach">
+            <h3 data-i18n="about_approach_title">How We Approach Our Work</h3>
+            <p data-i18n="about_approach_p1">
+              We do not try to impress with unnecessary noise or empty promises
+              — our core principle is calm, results-oriented work. We approach
+              every facility according to its actual scale, technological
+              processes, and applicable regulations so that the implemented
+              system is clear to staff and reliable during inspections.
+            </p>
+            <p class="about-approach-highlight" data-i18n="about_approach_p2">
+              That is why we are recommended by clients who seek not a formal
+              checkbox, but genuine and dependable compliance with food safety
+              requirements.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Core Services Section -->
+      <section class="section" id="services">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow" data-i18n="services_eyebrow"
+              >Our Services</span
+            >
+            <h2 data-i18n="services_title">
+              What Is Included in Your HACCP Package?
+            </h2>
+            <p data-i18n="services_sub">
+              Everything you need to pass sanitary inspections smoothly
+            </p>
+          </div>
+
+          <div class="cards-grid cards-grid-3">
+            <a
+              href="haccp-implementation.html"
+              class="service-card service-card-link"
+            >
+              <div class="card-icon">⚙️</div>
+              <h3 data-i18n="srv_card_1_title">HACCP System Implementation</h3>
+              <p data-i18n="srv_card_1_desc">
+                Systems tailored to HoReCa, food production, and retail
+                operations following the 12-step implementation framework.
+              </p>
+              <span class="card-more" data-i18n="btn_read_more"
+                >Learn more →</span
+              >
+            </a>
+
+            <a
+              href="internal-audit.html"
+              class="service-card service-card-link"
+            >
+              <div class="card-icon">🔍</div>
+              <h3 data-i18n="srv_card_2_title">Internal &amp; Final Audit</h3>
+              <p data-i18n="srv_card_2_desc">
+                Facility inspection based on the state audit checklist, gap
+                identification, and a practical corrective action plan.
+              </p>
+              <span class="card-more" data-i18n="btn_read_more"
+                >Learn more →</span
+              >
+            </a>
+
+            <a
+              href="allergens-acrylamide.html"
+              class="service-card service-card-link"
+            >
+              <div class="card-icon">🧪</div>
+              <h3 data-i18n="srv_card_3_title">
+                Allergens &amp; Acrylamide Control
+              </h3>
+              <p data-i18n="srv_card_3_desc">
+                Chemical hazard management, allergen matrix, menu and label
+                specifications, and thermal processing control.
+              </p>
+              <span class="card-more" data-i18n="btn_read_more"
+                >Learn more →</span
+              >
+            </a>
+
+            <a href="legislation.html" class="service-card service-card-link">
+              <div class="card-icon">⚖️</div>
+              <h3 data-i18n="srv_card_4_title">
+                Regulatory &amp; Legal Framework
+              </h3>
+              <p data-i18n="srv_card_4_desc">
+                Practical application of Codex Alimentarius, ISO 22000, and
+                Georgian technical regulations (No. 173, No. 301, No. 118,
+                etc.).
+              </p>
+              <span class="card-more" data-i18n="btn_read_more"
+                >Learn more →</span
+              >
+            </a>
+
+            <a
+              href="regulatory-updates.html"
+              class="service-card service-card-link"
+            >
+              <div class="card-icon">📰</div>
+              <h3 data-i18n="srv_card_5_title">Regulatory Updates</h3>
+              <p data-i18n="srv_card_5_desc">
+                Tracking updates in technical regulations and verifying
+                compliance of food labeling and food-contact materials.
+              </p>
+              <span class="card-more" data-i18n="btn_read_more"
+                >Learn more →</span
+              >
+            </a>
+
+            <a
+              href="./documentation.html"
+              class="service-card service-card-link"
+            >
+              <div class="card-icon">📋</div>
+              <h3 data-i18n="srv_card_6_title">
+                Documentation &amp; Staff Training
+              </h3>
+              <p data-i18n="srv_card_6_desc">
+                Process flowcharts, hazard analysis, PRP/SOP programs,
+                operational logs, and practical staff training.
+              </p>
+              <span class="card-more" data-i18n="btn_read_more"
+                >Learn more →</span
+              >
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Industries Served -->
+      <section class="section section-alt" id="industries">
+        <div class="container">
+          <div class="section-header">
+            <span class="section-eyebrow" data-i18n="ind_eyebrow"
+              >Industries</span
+            >
+            <h2 data-i18n="ind_title">Industries We Serve</h2>
+          </div>
+
+          <div class="industries-grid">
+            <div class="industry-item">
+              <span class="ind-icon">🍽️</span>
+              <span data-i18n="ind_1">Restaurants &amp; Cafes</span>
+            </div>
+            <div class="industry-item">
+              <span class="ind-icon">🥐</span>
+              <span data-i18n="ind_2">Bakeries &amp; Pastry Shops</span>
+            </div>
+            <div class="industry-item">
+              <span class="ind-icon">🏭</span>
+              <span data-i18n="ind_3">Food Production Facilities</span>
+            </div>
+            <div class="industry-item">
+              <span class="ind-icon">📦</span>
+              <span data-i18n="ind_4">Warehouses</span>
+            </div>
+            <div class="industry-item">
+              <span class="ind-icon">🏨</span>
+              <span data-i18n="ind_5">Hotels &amp; Catering</span>
+            </div>
+            <div class="industry-item">
+              <span class="ind-icon">🛒</span>
+              <span data-i18n="ind_6">Markets &amp; Supermarkets</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact & Quote Form -->
+      <section class="section section-alt" id="contact">
+        <div class="container contact-grid">
+          <div class="contact-info">
+            <span class="section-eyebrow" data-i18n="contact_eyebrow"
+              >Contact Us</span
+            >
+            <h2 data-i18n="contact_title">Get a Free Consultation</h2>
+            <p data-i18n="contact_desc">
+              Fill out the form and our food safety specialist will contact you.
+            </p>
+            <ul class="contact-details">
+              <li>
+                <span class="phone-dropdown-wrap">
+                  <button
+                    type="button"
+                    class="phone-link phone-trigger"
+                    data-phone="+995555637701"
+                    aria-expanded="false"
+                  >
+                    📞 +995 555 63 77 01 ▾
+                  </button>
+
+                  <div class="phone-menu" role="menu">
+                    <a href="tel:+995555637701" data-i18n="phone_call">Call</a>
+                    <button
+                      type="button"
+                      class="copy-phone-btn"
+                      data-phone="+995555637701"
+                      data-i18n="phone_copy"
+                    >
+                      Copy
+                    </button>
+                  </div>
+                </span>
+              </li>
+
+              <li>
+                <span class="phone-dropdown-wrap">
+                  <button
+                    type="button"
+                    class="phone-link phone-trigger"
+                    data-phone="+995558586894"
+                    aria-expanded="false"
+                  >
+                    📞 +995 558 58 68 94 ▾
+                  </button>
+
+                  <div class="phone-menu" role="menu">
+                    <a href="tel:+995558586894" data-i18n="phone_call">Call</a>
+                    <button
+                      type="button"
+                      class="copy-phone-btn"
+                      data-phone="+995558586894"
+                      data-i18n="phone_copy"
+                    >
+                      Copy
+                    </button>
+                  </div>
+                </span>
+              </li>
+              <li class="email-dropdown-wrap">
+                <button
+                  type="button"
+                  class="email-link email-trigger"
+                  id="emailTrigger"
+                  aria-expanded="false"
+                  aria-controls="emailMenu"
+                >
+                  ✉️ info@tezahaccp.ge ▾
+                </button>
+
+                <div class="email-menu" id="emailMenu">
+                  <a
+                    href="https://mail.google.com/mail/?view=cm&fs=1&to=info@tezahaccp.ge&su=HACCP%20Consultation"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    data-i18n="email_gmail"
+                  >
+                    Send via Gmail
+                  </a>
+                  <button
+                    type="button"
+                    id="copyEmailBtn"
+                    data-email="info@tezahaccp.ge"
+                    data-i18n="email_copy"
+                  >
+                    Copy email
+                  </button>
+                </div>
+              </li>
+              <li>
+                <a
+                  href="https://maps.app.goo.gl/F6m2upFCKyyXKHUo8"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="location-link"
+                  data-i18n="contact_loc"
+                >
+                  📍 98 Vazha-Pshavela St, Batumi
+                </a>
+              </li>
+            </ul>
+            <div class="contact-map">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d745.4225033737107!2d41.6374056696121!3d41.64083140044521!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4067876c45ab086b%3A0xcf608810af852f1!2sTeza%20HACCP!5e0!3m2!1sen!2sge!4v1797490415715!5m2!1sen!2sge"
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allowfullscreen=""
+                title="TEZA HACCP location on map"
+              ></iframe>
+            </div>
+          </div>
+
+          <form class="quote-form" id="quoteForm">
+            <div class="form-group">
+              <label for="businessType" data-i18n="form_type_label"
+                >Facility Type</label
+              >
+              <input
+                type="text"
+                id="businessType"
+                name="obieqti"
+                placeholder="E.g.: restaurant, bakery, meat processing facility"
+                data-i18n-placeholder="form_type_placeholder"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="clientName" data-i18n="form_name_label"
+                >Full Name / Company</label
+              >
+              <input
+                type="text"
+                id="clientName"
+                name="Saxeli_/_Kompania"
+                placeholder="Name Surname / Example LLC"
+                data-i18n-placeholder="form_name_placeholder"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="clientEmail" data-i18n="form_email_label"
+                >Email</label
+              >
+              <input
+                type="email"
+                id="clientEmail"
+                name="Email"
+                placeholder="name@company.ge"
+                data-i18n-placeholder="form_email_placeholder"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="clientPhone" data-i18n="form_phone_label"
+                >Phone Number</label
+              >
+              <input
+                type="tel"
+                id="clientPhone"
+                name="Tel:"
+                placeholder="+995 5XX XX XX XX"
+                required
+              />
+            </div>
+
+            <div class="form-group">
+              <label for="clientMessage" data-i18n="form_message_label"
+                >Additional Information (Optional)</label
+              >
+              <textarea
+                id="clientMessage"
+                name="Info"
+                rows="3"
+                placeholder="City, brief overview of operations or menu, inspection timeline..."
+                data-i18n-placeholder="form_message_placeholder"
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="btn btn-primary btn-full"
+              data-i18n="form_submit"
+            >
+              Send Request
+            </button>
+            <p class="form-status" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="footer-top">
+          <div class="footer-contacts">
+            <span class="phone-dropdown-wrap">
+              <button
+                type="button"
+                class="phone-link phone-trigger"
+                data-phone="+995555637701"
+                aria-expanded="false"
+              >
+                📞 +995 555 63 77 01 ▾
+              </button>
+
+              <div class="phone-menu" role="menu">
+                <a href="tel:+995555637701" data-i18n="phone_call">Call</a>
+                <button
+                  type="button"
+                  class="copy-phone-btn"
+                  data-phone="+995555637701"
+                  data-i18n="phone_copy"
+                >
+                  Copy
+                </button>
+              </div>
+            </span>
+
+            <span class="phone-dropdown-wrap">
+              <button
+                type="button"
+                class="phone-link phone-trigger"
+                data-phone="+995558586894"
+                aria-expanded="false"
+              >
+                📞 +995 558 58 68 94 ▾
+              </button>
+
+              <div class="phone-menu" role="menu">
+                <a href="tel:+995558586894" data-i18n="phone_call">Call</a>
+                <button
+                  type="button"
+                  class="copy-phone-btn"
+                  data-phone="+995558586894"
+                  data-i18n="phone_copy"
+                >
+                  Copy
+                </button>
+              </div>
+            </span>
+
+            <a href="mailto:info@tezahaccp.ge" class="footer-link"
+              >✉️ info@tezahaccp.ge</a
+            >
+
+            <a
+              href="https://maps.app.goo.gl/F6m2upFCKyyXKHUo8"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="footer-link"
+              data-i18n="contact_loc"
+            >
+              📍 98 Vazha-Pshavela St, Batumi
+            </a>
+          </div>
+
+          <div class="footer-socials" aria-label="Social media">
+            <a
+              href="https://www.facebook.com/tezahaccp/"
+              target="_blank"
+              rel="noopener noreferrer me"
+              class="footer-social-link footer-social-fb"
+              aria-label="TEZA HACCP Facebook"
+            >
+              <svg
+                width="16"
+                height="16"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.99 3.66 9.13 8.44 9.88v-6.99H7.9V12h2.54V9.8c0-2.51 1.49-3.89 3.78-3.89 1.09 0 2.24.2 2.24.2v2.46h-1.26c-1.24 0-1.63.77-1.63 1.56V12h2.78l-.44 2.89h-2.34v6.99C18.34 21.13 22 16.99 22 12z"
+                />
+              </svg>
+              <span>Facebook</span>
+            </a>
+
+            <a
+              href="https://www.linkedin.com/company/tezahaccp/"
+              target="_blank"
+              rel="noopener noreferrer me"
+              class="footer-social-link footer-social-li"
+              aria-label="TEZA HACCP LinkedIn"
+            >
+              <svg
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                fill="currentColor"
+                aria-hidden="true"
+              >
+                <path
+                  d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.72v20.56C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.72V1.72C24 .77 23.2 0 22.22 0z"
+                />
+              </svg>
+              <span>LinkedIn</span>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p class="footer-copy">
+            © 2026 <span data-i18n="brand_name">TEZA HACCP</span>.
+            <span data-i18n="footer_rights">All rights reserved.</span>
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
